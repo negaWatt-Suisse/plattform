@@ -1,0 +1,672 @@
+[
+  {
+    "idtrad": "2",
+    "trad": "Agir ensemble pour faire de la sobriété une réalité.",
+    "idtag": null,
+    "iddocumentation": "2%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "3",
+    "trad": "# En quoi cela consiste?\n\n## La sobriété a besoin de légitimité, de connaissances partagées et d’une mise en œuvre collective.\n\nEn Suisse, de nombreuses ONG, collectivités publiques, fondations, associations professionnelles et institutions de recherche s’engagent en faveur de la sobriété. Pourtant, les collaborations et les échanges entre ces acteurs restent encore limités. Cette fragmentation a constitué l’un des points de départ de la consultation et de la vision qui en a émergé : la création d’un réseau suisse de la sobriété, destiné à renforcer la légitimité de la sobriété, partager les connaissances, favoriser les synergies et faire émerger des actions collectives.\n\n### De nombreux acteurs\n\nLa sobriété prend une place croissante dans les politiques publiques, les collectivités, la recherche et les ONG. L’engagement est fort et les initiatives se multiplient, mais elles restent encore peu coordonnées.\n\n### Des connaissances fragmentées\n\nLes expériences et les connaissances restent dispersées entre les projets, les organisations et les différentes régions linguistiques. Des terminologies et des réseaux distincts compliquent les échanges, limitent les synergies et conduisent parfois à traiter plusieurs fois les mêmes questions.\n\n### Un impact collectif\n\nLe réseau met en relation les compétences et les expériences existantes, facilite le partage des connaissances, favorise les synergies et contribue à faire émerger et à mettre en œuvre des mesures de sobriété à différents niveaux.",
+    "idtag": null,
+    "iddocumentation": "3%%%43%%%Ziel___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "5",
+    "trad": "# Quelle sobriété pour les communes ?\n\nComment rendre la sobriété concrète au niveau communal ? Ce projet recueille les expériences, les besoins et les exemples issus de la pratique, puis les met à disposition à travers le développement d’une base de connaissances, ainsi que l’organisation de discussions, de rencontres de partage d’expériences et d’événements.",
+    "idtag": null,
+    "iddocumentation": "4%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "6",
+    "trad": "# De quoi s’agit-il ?\n\n## Identifier\n\n### Comprendre les besoins\n\nQuelles questions se posent dans les communes ? Quelles démarches existent déjà ? Quelles informations et quels outils sont nécessaires pour passer à l’action ?\n\n## Échanger\n\n### Partager d’expériences\n\nCréer des espaces d’échange permettant aux communes d’apprendre les unes des autres et de partager leurs expériences concrètes de mise en œuvre.\n\n## Transformer\n\n### Renforcer la mise en œuvre\n\nTransformer les exemples et les mesures identifiés en ressources concrètes et directement utilisables par l’administration, les responsables politiques et les acteurs locaux.",
+    "idtag": null,
+    "iddocumentation": "5%%%43%%%Ziel___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "7",
+    "trad": "La phase de consultation du réseau Sobriété a mis en évidence le besoin des communes d’être accompagnées dans la mise en œuvre de mesures de sobriété. Dans cette perspective, ce projet pilote vise à constituer des groupes d’échange entre communes, leur permettant de partager leurs retours d’expérience et d’identifier des solutions concrètes autour de thématiques spécifiques de sobriété, comme les possibilités de multi-usage des bâtiments publics.\n\nCes groupes bénéficieront de l’accompagnement d’expert·es et disposeront d’exemples de bonnes pratiques afin de favoriser le partage de connaissances, l’émergence de nouvelles idées et la mise en œuvre de mesures adaptées à leur contexte local.",
+    "idtag": null,
+    "iddocumentation": "6%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "40",
+    "trad": "Le projet Tournesol à Martigny, dans le quartier de Couvrieu, s’inscrit dans le développement d’une communauté électrique locale (CEL). Il vise à transformer les pratiques de consommation énergétique en développant une culture de la sobriété, du partage et de la flexibilité.\n\nTrois ateliers sont organisés avec la population afin de réunir les [*habitant.es*](http://habitant.es) du quartier autour de la création d’une CEL et du développement d’actions de sobriété. Ces ateliers seront soutenus par:\n\n- une dynamique de quartier déjà fortement présente;\n- un outil numérique permettant de visualiser la production photovoltaïque et la consommation d’électricité à l’échelle des bâtiments et du quartier. L’objectif est de rendre visibles les possibilités d’action collective et de faciliter l’identification de complémentarités entre production et consommation;\n- un accompagnement permettant de prendre en compte les dynamiques sociales présentes dans le quartier;\n- une liste d’actions de sobriété pouvant être mises en œuvre à l’échelle du quartier.",
+    "idtag": null,
+    "iddocumentation": "1%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "41",
+    "trad": "# Donner une légitimité à la sobriété\n\nEn politique, la sobriété est encore souvent assimilée à une privation, voire reste mal comprise. Pourtant, il devient de plus en plus évident que les appels aux comportements individuels volontaires ne suffisent pas. L’action politique est indispensable : elle doit créer des conditions-cadres qui facilitent et encouragent les comportements sobres.",
+    "idtag": null,
+    "iddocumentation": "41%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "42",
+    "trad": "# Une sobriété éclairée et documentée\n\nQuelles mesures de sobriété existent et quels sont leurs effets ? Nous mettons à disposition un catalogue détaillé de mesures, comprenant des descriptions approfondies et des exemples de bonnes pratiques ayant fait leurs preuves. Nous modélisons également les effets de ces mesures sur des indicateurs énergétique et climatique.",
+    "idtag": null,
+    "iddocumentation": "42%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "43",
+    "trad": "Les débats et réflexions sur le système agroalimentaire suisse se heurtent à la difficulté d’objectiver et de comparer les différentes trajectoires possibles. Si de nombreux principes et objectifs sont avancés, les ordres de grandeur permettant d’évaluer et de comparer leurs effets restent plus rares. Ce travail vise donc à :\n\n- Établir un diagnostic de l’état actuel du système agroalimentaire suisse et des politiques qui l’encadrent ;\n- Développer, partager et pérenniser un outil de modélisation, associé à un carnet de mesures quantifiées et documentées, afin d’éclairer et de structurer le débat public sur la transition vers une agriculture et une alimentation saines et durables ;\n- Élaborer un scénario de transition, fondé sur un ensemble de mesures concrètes, afin de favoriser l’émergence d’un système agroalimentaire souhaitable et soutenable.\n\nLa modélisation est réalisée en collaboration avec l’EPFL-LEURE, en s’appuyant sur les outils Speed2Zero et True Cost of Food.",
+    "idtag": null,
+    "iddocumentation": "45%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "45",
+    "trad": "Les carnets de mesures du WSL, d’ENSU, de négaWatt, de l’Alliance climatique et de Pusch ont été rassemblés et analysés. Ils ont ensuite servi de base au développement d’une base de données consacrée aux mesures de sobriété.",
+    "idtag": null,
+    "iddocumentation": "46%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "46",
+    "trad": "Les mesures sont structurées et classées selon plusieurs niveaux : piliers, objectifs, thèmes, actions, mesures et modalités de mise en œuvre. Dans un premier temps, seul le pilier de la sobriété est pris en compte, avec un accent particulier sur deux objectifs : « Une alimentation pour toutes et tous » et « Réduire la consommation de produits d’origine animale ».",
+    "idtag": null,
+    "iddocumentation": "47%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "47",
+    "trad": "Une dizaine d’entretiens bilatéraux ont été menés afin d’identifier les besoins des utilisateur·trices concernant les types de mesures à intégrer, leur documentation et les fonctionnalités attendues de la plateforme. Notamment sur la base du prototype de visualisation interactive des actions de sobriété.",
+    "idtag": null,
+    "iddocumentation": "48%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "48",
+    "trad": "Une première stratégie de consultation en 2027 a été établie.",
+    "idtag": null,
+    "iddocumentation": "49%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "57",
+    "trad": "La partie backend servant de support à l'interface a été développée avec notamment une première structure de base de données pour l'organisation et la documentation des mesures. La base de données a ensuite été stocké sur baserow.io.\n\nEn parallèle, un prototype de visualisation interactive des données (les actions de sobriété) a été développé.",
+    "idtag": null,
+    "iddocumentation": "56%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "58",
+    "trad": "La base de données a été migrée vers les serveurs de l’EPFL et sa structure a été améliorée.\n\nEn parallèle, le prototype de visualisation des actions de sobriété a été amélioré sur la base des retours issus de la consultation. L’outil de modélisation de l’EPFL a également évolué, avec une simplification de certaines fonctionnalités et l’intégration de plusieurs actions de sobriété.\n\nÀ terme, les deux outils de visualisation ont vocation à fusionner en une plateforme commune.",
+    "idtag": null,
+    "iddocumentation": "58%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "59",
+    "trad": "La modélisation agricole de Speed2Zero a été améliorée, notamment par une meilleure représentation du cycle de l’azote et par la prise en compte de l’altitude dans la modélisation des pâturages.",
+    "idtag": null,
+    "iddocumentation": "63%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "60",
+    "trad": "Une première série d’actions a été documentée afin d’alimenter le prototype de visualisation et de lancer la consultation. Une cinquantaine de mesures sont désormais renseignées.",
+    "idtag": null,
+    "iddocumentation": "64%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "61",
+    "trad": "Un système de quantification des mesures a été développé et testé. Son évaluation se fera dans phase de consultation.",
+    "idtag": null,
+    "iddocumentation": "65%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "65",
+    "trad": "Ciao",
+    "idtag": null,
+    "iddocumentation": "65%%%108%%%Bericht___Dokumentation",
+    "langue": "it",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "69",
+    "trad": "Energy Savers est une initiative suisse qui rassemble les acteurs du secteur énergétique pour accélérer la transition énergétique. Elle s’adresse notamment aux entreprises d’approvisionnement en énergie et vise à renforcer leur engagement en faveur des économies d’énergie. L’initiative encourage le partage de connaissances et de bonnes pratiques, la collaboration entre acteurs et le développement de solutions concrètes. Elle cherche à mieux exploiter les potentiels de l’efficacité et de la sobriété énergétique grâce à des mesures d’incitation, de soutien et d’accompagnement. Elle favorise également le dialogue avec les milieux politiques et le public. La sobriété énergétique fait partie des thématiques abordées.\n\n&nbsp;",
+    "idtag": null,
+    "iddocumentation": "66%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "70",
+    "trad": "",
+    "idtag": null,
+    "iddocumentation": "67%%%110%%%Notiz___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "71",
+    "trad": "GROUP-IT est un projet de recherche lancé par la HES-SO Valais-Wallis et soutenu par l’Office fédéral de l’énergie (OFEN). Il vise à accélérer la transition énergétique en Suisse romande en facilitant l’installation de panneaux photovoltaïques et la rénovation énergétique des bâtiments. Les projets sont menés en partenariat avec les communes, qui proposent cet accompagnement à leurs habitants.  \nPour le photovoltaïque, les propriétaires bénéficient d’une pré-évaluation du potentiel solaire de leur toiture. GROUP-IT organise ensuite des visites techniques et des appels d’offres groupés auprès d’entreprises d’installation. Les offres reçues sont analysées et comparées afin de présenter aux propriétaires une sélection adaptée à leur bâtiment.  \nPour la rénovation énergétique, le dispositif propose une pré-évaluation de l’état du bâtiment, des coûts estimés et des subventions possibles.  \nL’objectif est de simplifier les démarches des propriétaires et de leur fournir une information neutre et accessible. L’initiative cherche également à mettre en relation les propriétaires avec les entreprises locales et à soutenir leur activité.  \nL'objectif de négaWatt est de devenir l'antenne Suisse-Allemande de Group-it et d'ajouter une couche sobriété au projet. Autant au niveau individuel (les logements) que de la Commune.\n\n&nbsp;",
+    "idtag": null,
+    "iddocumentation": "68%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "72",
+    "trad": "Ciao",
+    "idtag": "1%%%Organisme___Ebene",
+    "iddocumentation": null,
+    "langue": "it",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "73",
+    "trad": "Réseau sobriété",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "74",
+    "trad": "Ciao",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "it",
+    "idlien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "75",
+    "trad": "Ciao",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "it",
+    "idlien": null,
+    "idfichier": "1",
+    "data": null
+  },
+  {
+    "idtrad": "76",
+    "trad": "Ce travail a pour but de fixer des priorités au niveau national pour le développement d'actions afin de garantir un accès à toutes et tous à une alimentation de qualité.",
+    "idtag": null,
+    "iddocumentation": "73%%%110%%%Notiz___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "77",
+    "trad": "Identifier et définir, avec un large groupe d’acteurs des secteurs de l’industrie et de la consommation, des mesures de sobriété permettant de faire évoluer les pratiques de consommation et les modèles d’affaires industriels vers des modes de production et de consommation plus sobres et durables.",
+    "idtag": null,
+    "iddocumentation": "75%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "78",
+    "trad": "Le projet « Sobriété en politique » vise à renforcer la légitimité de la sobriété en Suisse, en la présentant comme un levier essentiel de la transition vers une société durable.\n\nPorté conjointement par le WWF Suisse et négaWatt Suisse, le projet s’articule autour de trois axes : développer un argumentaire et un narratif en faveur de la sobriété adapté au contexte politique, élaborer un carnet de mesures concrètes applicables à différents secteurs et ancrer la sobriété dans la formation et les débats politiques.\n\nLe projet vise à renforcer les liens avec les politiques publiques, de manière proactive, en proposant des mesures et des recommandations, et de manière réactive, en intervenant dans les processus législatifs et les consultations en cours. Une base de données de mesures éprouvées, notamment dans les domaines du bâtiment, de l’agriculture et de l’alimentation, permettra de documenter et de modéliser leurs économies d’énergie afin d’étayer leur pertinence politique. Le projet se poursuivra jusqu’en 2029.",
+    "idtag": null,
+    "iddocumentation": "77%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "79",
+    "trad": "À la suite de l’élaboration de sa planification énergétique territoriale intégrant la sobriété, la Ville de Nyon (SIL) souhaite concrétiser la mise en œuvre de mesures de sobriété dans le secteur du bâtiment.\n\nPour ce faire, elle organise un workshop réunissant différents acteurs du secteur immobilier afin de discuter des possibilités de mise en œuvre d’une série de mesures et d’identifier des synergies permettant de les développer.",
+    "idtag": null,
+    "iddocumentation": "80%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "80",
+    "trad": "Primeo Energie souhaite renforcer l’intégration de la sobriété dans son organisation et ses prestations aux ménages et aux entreprises, afin de réduire les consommations d’énergie et de ressources et de contribuer à la résilience de l’approvisionnement énergétique régional.\n\nnégaWatt-Suisse accompagne Primeo Energie dans un processus en quatre phases :\n\n1. Identifier les champs d’action : Analyser les documents de planification et les déplacements pendulaires afin d’identifier les potentiels d’intégration de la sobriété.\n2. Élaborer un concept de mesures : Présélectionner 20 à 30 mesures issues du catalogue de négaWatt et les structurer selon trois axes : employeur, prestataire pour les ménages et prestataire pour les entreprises.\n3. Sélectionner les mesures : Organiser un atelier participatif pour discuter et sélectionner 10 à 15 mesures prioritaires.\n4. Préparer la mise en œuvre : Documenter cinq mesures en précisant leurs modalités de mise en œuvre, les conditions nécessaires, les obstacles et les acteurs à impliquer.\n\nRésultat attendu : Une sélection structurée de 10 à 15 mesures de sobriété et des recommandations concrètes pour préparer leur mise en œuvre chez Primeo Energie.",
+    "idtag": null,
+    "iddocumentation": "91%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "81",
+    "trad": "À la suite du projet pilote mené en Suisse romande, plusieurs thématiques prioritaires ont été identifiées pour lesquelles des groupes d’échange seront constitués. Une documentation spécifique, destinée à soutenir les discussions et à faciliter le passage à l’action, sera également élaborée et mise à disposition sur la plateforme sobriété.\n\nEn parallèle, une démarche similaire sera déployée en Suisse alémanique et, selon les moyens disponibles, au Tessin.\n\nLe projet aboutira à la création d’un réseau national de groupes d’échange thématiques entre communes, soutenus par des expert·es et une documentation adaptée à chaque thématique.",
+    "idtag": null,
+    "iddocumentation": "7%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "82",
+    "trad": "La sobriété gagne en importance à l’échelle européenne, notamment dans un contexte de crises successives et de ressources limitées. De nombreuses initiatives et expériences de mise en œuvre existent déjà. Pour favoriser leur diffusion à plus grande échelle, il devient toutefois nécessaire de structurer et de renforcer les échanges d’expériences entre les professionnel·les chargé·es de concevoir et de mettre en œuvre ces démarches.\n\nC’est l’objectif de ce projet : créer des groupes d’échange européens pour partager les expériences et renforcer les compétences en matière de mise en œuvre d’actions de sobriété à l’échelle locale et régionale.",
+    "idtag": null,
+    "iddocumentation": "96%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "83",
+    "trad": "La sobriété gagne en importance à l’échelle européenne, notamment dans un contexte de crises successives et de ressources limitées. De nombreuses initiatives et expériences de mise en œuvre existent déjà, tandis que les politiques publiques s’intéressent de plus en plus à cette approche.\n\nPour favoriser son déploiement à plus grande échelle, il est toutefois nécessaire de renforcer sa légitimité en mettant à disposition des argumentaires étayés ainsi que des catalogues d’actions documentés et quantifiés.\n\nC’est l’objectif de ce projet : créer une plateforme européenne d’échange et de ressources permettant aux différents acteurs et actrices de la sobriété d’accéder aux connaissances, aux outils et aux expériences nécessaires pour promouvoir et développer la sobriété aux niveaux régional et national.",
+    "idtag": null,
+    "iddocumentation": "98%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "84",
+    "trad": "Sur l’arc transfrontalier franco-suisse, les dérèglements environnementaux imposent une transformation profonde des modèles économiques et des conditions de travail. Malgré plusieurs initiatives existantes, les entreprises et les collectivités manquent souvent de moyens humains, financiers et méthodologiques pour engager ces transformations.\n\nLe projet vise à renforcer la résilience des territoires en accompagnant les acteurs économiques et publics dans l’adaptation de leurs activités et de leurs stratégies.\n\nIl s’articule autour de deux phases :\n\n1. Développer des outils d’analyse et de planification : élaborer et tester des outils pour évaluer la vulnérabilité des modèles économiques, analyser les chaînes de valeur et définir des plans de transition opérationnels.\n2. Accompagner la transformation : soutenir financièrement et méthodologiquement les structures dans la mise en œuvre de leurs plans d’action, tout en formant les acteurs concernés.\n\nTrois filières prioritaires seront abordées :\n\n- Industrie : développer des infrastructures mutualisées pour réduire les consommations d’énergie et de ressources.\n- Agriculture : accompagner l’adaptation et la diversification des cultures face au changement climatique.\n- Tourisme : favoriser la diversification des activités et le développement d’un tourisme quatre saisons.\n\nLe projet s'adresse en priorité aux PME, aux structures de l'économie sociale et solidaire ainsi qu'aux collectivités de petite et moyenne taille.\n\nDéployé sur trois ans dans les départements français de l’Ain, du Doubs, du Jura, de la Haute-Savoie et du Territoire de Belfort, ainsi que dans les cantons suisses du Valais, de Genève, de Vaud, du Jura, de Neuchâtel et de Bâle-Ville et Bâle-Campagne, le projet repose sur une coopération transfrontalière étroite.\n\nL’ambition est de faire évoluer les territoires d’une logique de gestion de crise vers une stratégie d’adaptation et d’atténuation à long terme, en renforçant la coopération entre acteurs économiques et publics et en développant des modèles plus sobres, résilients et adaptés aux limites environnementales.\n\nTexte collé.txt\n\n&nbsp;",
+    "idtag": null,
+    "iddocumentation": "100%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "85",
+    "trad": "La pratique de l’escalade n’est pas sans impact sur l’environnement, notamment en raison des déplacements vers les sites de grimpe, qui s’effectuent encore souvent en voiture.\n\nAfin de promouvoir des pratiques plus sobres, Mountain Wilderness et négaWatt-Suisse s’engagent à valoriser des exemples positifs à travers une communication active auprès des pratiquant·es et l’accompagnement de communes pilotes. L’objectif est de favoriser et de faciliter l’accès aux sites d’escalade en transports publics.",
+    "idtag": null,
+    "iddocumentation": "102%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "86",
+    "trad": "Afin de soutenir les trois axes du réseau sobriété – légitimité, inspiration et mise en œuvre –, un travail de documentation et de quantification est en cours de développement. Il vise à mettre à disposition des collectivités publiques et des autres acteurs de la transition des connaissances et des outils solides pour identifier, évaluer et déployer des actions de sobriété.\n\nCe travail s’articule autour de trois composantes complémentaires :\n\n- Un catalogue de mesures de sobriété : rassemblement et structuration d’actions issues de différentes sources, enrichies par des exemples de bonnes pratiques et une documentation sur leurs modalités de mise en œuvre, les conditions nécessaires et les acteurs à mobiliser.\n- La quantification des impacts : développement d’une méthodologie permettant d’évaluer les effets des mesures, notamment en matière de consommation énergétique et d’émissions de gaz à effet de serre, afin de mieux comprendre leur potentiel et de renforcer leur légitimité.\n- La modélisation et l’élaboration de scénarios : intégration des mesures dans des outils de modélisation afin d’évaluer leurs effets cumulés, d'explorer différentes trajectoires de sobriété et de soutenir la définition de stratégies adaptées aux territoires et aux secteurs d’activité.\n\nL’ensemble de ces ressources a vocation à être partagé au sein du réseau sobriété et mis à disposition sur une plateforme commune. Il permettra de faciliter les échanges d’expériences, d'inspirer de nouvelles initiatives et de soutenir le passage à l’action.",
+    "idtag": null,
+    "iddocumentation": "108%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "88",
+    "trad": "Quelle sobriété dans ma commune?",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL16%%%2%%%Projekt___Ebene%%%Suffizienz in Gemeinden.",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "89",
+    "trad": "Pilote Romandie, quelle sobriété dans ma commune?",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "90",
+    "trad": "Consultation",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL23%%%4%%%Aktivität___Ebene%%%Konsultation",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "91",
+    "trad": "Développement du sondage",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL17%%%5%%%Schritt___Ebene%%%Fragebogen Entwiclung",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "92",
+    "trad": "Diffusion du sondage",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL18%%%5%%%Schritt___Ebene%%%Fragebogen Verbreitung",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "93",
+    "trad": "Analyse du sondage",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL19%%%5%%%Schritt___Ebene%%%Fragebogen Analyse und Ergebniss",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "94",
+    "trad": "Mobilisation",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL24%%%4%%%Aktivität___Ebene%%%Mobilisierung",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "95",
+    "trad": "Organisation d'un workshop de mobilisation",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL20%%%5%%%Schritt___Ebene%%%Organisation und Verbreitung",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "96",
+    "trad": "Modération du workshop",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL21%%%5%%%Schritt___Ebene%%%Moderation",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "97",
+    "trad": "Analyse du workshop et diffusion des résultats",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL22%%%5%%%Schritt___Ebene%%%Auswertung und Verbreitung der Ergebnisse",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "98",
+    "trad": "# Pilote en Romandie – Quelle sobriété dans ma commune ? Webinaire de mobilisation\n\n## Résumé et résultats\n\nDans le cadre du projet pilote romand « Quelle sobriété dans ma commune ? », le Réseau sobriété suisse a organisé un webinaire afin de favoriser la création de groupes de travail entre communes et de les accompagner dans la mise en œuvre d’actions de sobriété.\n\nVingt-cinq personnes ont participé au webinaire. Les échanges ont révélé un vif intérêt pour un prochain rendez-vous en avril, consacré à deux thématiques : « Confort et sobriété » et « Dynamiques coopératives et mutualisation ».\n\nCe webinaire faisait suite à la diffusion d’un sondage auquel 65 communes ont répondu. Les réponses ont notamment fait ressortir le souhait de pouvoir échanger sur leurs expériences et de disposer de documentation sur les actions de sobriété.\n\n## Contexte\n\nÀ la suite d’une phase de consultation menée en 2024 et 2025, le Réseau sobriété suisse a été lancé en 2026 autour de trois axes :\n\n1. Renforcer la légitimité de la sobriété\n2. Documenter la sobriété\n3. Activer la sobriété\n\nLe projet pilote romand « Quelle sobriété dans ma commune ? » s’inscrit dans le troisième axe. Il vise à accompagner les communes dans la mise en œuvre d’actions de sobriété.\n\nPour préparer ce travail, un sondage a d’abord été envoyé aux communes afin de recenser leurs connaissances, leurs projets et leurs besoins en matière de sobriété. Le webinaire a ensuite été organisé à partir des résultats du sondage, dans le but de créer des groupes d’échange entre communes autour d’actions de sobriété.\n\n## Déroulé du webinaire\n\nLe webinaire, animé par David Moreau de négaWatt-Suisse et Barbara Nicoloso de Virage énergie, s’est déroulé en quatre temps :\n\n1. **Présentation des résultats du sondage « Quelle sobriété dans ma commune ? »**  \n65 réponses montrent que les communes souhaitent échanger leurs expériences et accéder à de la documentation pour mettre en œuvre des actions. Elles expriment également le besoin d’être soutenues par des directives cantonales.\n2. **Présentation du contexte français** et d’exemples issus de la Ville de Lyon et de la Région Bretagne.\n3. **Introduction aux possibilités de multifonctionnalité des bâtiments publics.**  \nLa démarche consiste à analyser les besoins, puis à mettre en place des actions, notamment en dehors des heures habituelles d’exploitation. Parmi les exemples évoqués : accueillir des personnes sans abri pendant la nuit, créer des refuges climatiques en période de canicule tout en aménageant un centre d’information pour les femmes victimes de violences conjugales.\n4. **Temps de réflexion** sur la création de groupes d’échange entre communes autour d’actions de sobriété.\n\n## Création de groupes d’échange entre communes\n\nLa discussion s’est déroulée en cinq étapes :\n\n1. **Les thématiques** : plusieurs sujets ont été identifiés.\n  1. **Confort et sobriété** : notamment autour de la climatisation.\n  2. **Coopératives d’habitation** : création de telles structures dans les villages et transformation de propriétés par étages (PPE) en coopératives.\n  3. **Mutualisation des espaces** : création de chambres d’amis ou d’espaces de coworking, et mise à disposition de locaux dans les bâtiments communaux.\n  4. **Mutualisation des équipements** : parc de véhicules communaux, mobilité et véhicules partagés, ou encore partage d’appareils électroménagers.\n2. **Les besoins en documentation** pour alimenter les échanges : exemples concrets, étapes de mise en œuvre, obstacles rencontrés et indicateurs. Une analyse SWOT — forces, faiblesses, opportunités et menaces — a notamment été évoquée.\n3. **Les partenaires à associer à l’organisation des échanges** :\n  1. Associations et labels communaux\n  2. Cantons et Confédération, notamment SuisseÉnergie\n  3. Organisations non gouvernementales (ONG)\n  4. Autres partenaires : filières professionnelles et milieu académique\n4. **Les modalités d’échange** : le webinaire et la bibliothèque d’actions ont suscité le plus d’intérêt.\n5. **Le prochain rendez-vous** : un nouveau webinaire est prévu en avril.",
+    "idtag": null,
+    "iddocumentation": "112%%%68%%%Ergebniss___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "99",
+    "trad": "Élections fédérales 2027 : préparer l’activation politique de la sobriété",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL124%%%2%%%Projekt___Ebene%%%Nationalratswahlen 2027: Die politische Aktivierung der Suffizienz vorbereiten",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "100",
+    "trad": "Le projet vise à renforcer la place de la sobriété dans le débat politique suisse et à favoriser son appropriation par les responsables politiques. Il repose sur une collaboration entre Klima-Allianz et négaWatt-CH, qui mettent en synergie leurs compétences en matière de communication, de mobilisation et d'expertise technique.\n\nLa collaboration s’articule autour de deux axes complémentaires :\n\n- 2027 – Mobilisation en amont des élections : Klima-Allianz développe des récits climatiques dans le cadre de son projet narratif, actualise le Rating des caisses de pensions et mène une campagne de communication comprenant notamment Pas d’été à 50 °C et une manifestation nationale. négaWatt-CH apporte les données techniques nécessaires pour étayer ces récits et soutenir la mobilisation, notamment des chiffres relatifs aux impacts énergétiques et climatiques de mesures clés dans les domaines de la sobriété, du bâtiment et de l’agriculture. Les récits et les données sont mis à disposition sur la plateforme.\n- 2028 – Activation de la sobriété auprès des élu·es : après les élections, Klima-Allianz développe des récits documentés et des formations destinés aux responsables politiques fraîchement élu·es, afin de les sensibiliser et de renforcer leur capacité à agir en faveur de la sobriété. négaWatt-CH contribue à cette démarche en fournissant les données techniques permettant de documenter les récits et les formations, en synergie avec la démarche du CLER. Les ressources sont ensuite diffusées sur la plateforme.\n\nLa complémentarité des deux organisations permet ainsi de relier expertise technique, construction de récits, mobilisation citoyenne et activation politique. négaWatt-CH renforce la crédibilité et la portée des messages grâce à son expertise sur les potentiels énergétiques et climatiques de la sobriété, tandis que Klima-Allianz assure leur traduction en outils de communication et de mobilisation politique.",
+    "idtag": null,
+    "iddocumentation": "115%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "101",
+    "trad": "Ce projet Interreg vise à évaluer le confort thermique dans les établissements scolaires et la manière dont il est perçu par les élèves âgés de 11 à 15 ans. Une trentaine d’écoles, réparties entre la France, l’Allemagne et la Suisse, seront étudiées.\n\nL’évaluation s’articule autour de deux approches complémentaires. La première, technique, repose sur des mesures de température réalisées au sein des bâtiments scolaires. La seconde, qualitative, vise à recueillir le ressenti des élèves au moyen de sondages et de discussions, afin de mieux comprendre leur perception du confort thermique.\n\nnégaWatt est responsable du volet qualitatif en Suisse. Ce travail est mené en collaboration avec Virage Énergie, responsable du volet qualitatif en France, et XXX, qui assure la coordination générale et le pilotage du projet.",
+    "idtag": null,
+    "iddocumentation": "117%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "102",
+    "trad": "Évaluation du confort thermique et de sa perception dans les écoles.",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "103",
+    "trad": "Un bureau des guides éco-responsable",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL127%%%2%%%Projekt___Ebene%%%Ein umweltbewusstes Bergführerbüro",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "104",
+    "trad": "Sobriété, biodiversité et confort dans les gares",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL128%%%2%%%Projekt___Ebene%%%Suffizienz, Biodiversität und Komfort an Bahnhöfen",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "105",
+    "trad": "En collaboration avec les Transports publics fribourgeois (TPF), ce projet vise à développer et à mettre en œuvre un concept d’aménagement des gares qui valorise les espaces publics et leurs usages, tout en favorisant la biodiversité et le confort des usagers. Il s’agit notamment d’améliorer la qualité de l’attente dans les gares et de promouvoir des aménagements et des comportements sobres, permettant de mieux faire face aux périodes de fortes chaleurs comme de grand froid.",
+    "idtag": null,
+    "iddocumentation": "121%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "106",
+    "trad": "Embassadeur.drice sobriété",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "107",
+    "trad": "La sobriété est une démarche transversale qui englobe de nombreux domaines et reste encore largement méconnue. Son développement nécessite donc un travail de sensibilisation et de formation des acteurs et actrices des différents secteurs, afin de leur permettre d'en comprendre les enjeux, les principes et les modalités concrètes de mise en œuvre.\n\n\n\nC'est l'objectif de cette démarche, qui vise à accompagner progressivement les acteurs du terrain dans l'appropriation de la sobriété et son intégration dans leurs pratiques professionnelles. Dans un premier temps, elle propose des formats courts de formation-discussion, d'une durée de deux à trois heures. Ces rencontres permettront d'introduire les concepts clés, de présenter des exemples concrets et d'échanger sur les possibilités d'application dans les différents contextes professionnels.",
+    "idtag": null,
+    "iddocumentation": "124%%%40%%%Beschreibung___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "108",
+    "trad": "# **Contexte**\n\nEn septembre, un cycle de trois ateliers a été initié afin d'accompagner la création d'une CEL. Le premier atelier visait à présenter les enjeux liés à la création d'une CEL ainsi que les différentes structures envisageables. Le deuxième atelier, qui fait l'objet du présent rapport, a permis d'approfondir la question de la structure et de l'enrichir par une réflexion sur les actions de sobriété qui pourraient être développées au sein de la CEL. Le dernier atelier, prévu en décembre, portera sur la gouvernance, la collaboration avec Sinergy et les prochaines étapes.\n\n# **Objectifs**\n\n- Affiner la structure et la gouvernance de la CEL.\n- Étudier les possibilités de développer des actions de sobriété au sein de la CEL.\n\n# **La sobriété**\n\nLa sobriété est une démarche qui vise à réduire les consommations d'énergie et de ressources ainsi que les émissions de gaz à effet de serre, en faisant évoluer les normes sociales, les imaginaires, les organisations collectives et les modes de vie. Elle cherche ainsi à respecter les limites planétaires tout en garantissant le bien-être.\n\nEn Suisse, la sobriété permettrait de réduire la consommation d'énergie d'environ 20 %.\n\n# **Déroulé**\n\nL'atelier s'est déroulé à Martigny, le \\[date à compléter\\], et a réuni \\[nombre à compléter\\] participant·es, représentant \\[fonctions et organisations à compléter\\].\n\nIl s'est articulé en deux parties : une première consacrée à la gouvernance de la CEL, puis une seconde portant sur les actions de sobriété susceptibles d'être développées dans ce cadre.\n\nLa première partie a débuté par une présentation des premières étapes de création de la CEL et des différentes formes qu'elle pourrait prendre, accompagnée d'une modélisation des revenus générés selon les scénarios envisagés. Cette présentation a ensuite été suivie d'une discussion visant à recueillir les avis et les attentes des participant·es.\n\nLa deuxième partie a également débuté par une présentation de trois axes d'action possibles : la coordination et la communication interne à la CEL, la sobriété et la flexibilité. Une discussion par thématique a ensuite été organisée pour chacun de ces axes afin d'identifier les possibilités concrètes de développement de ces actions.\n\n# **Résultats**\n\n## **Affiner la stratégie de gouvernance**\n\nA COMPLETER\n\n## **Potentiel pour des actions de sobriété**\n\nComme illustré dans le chapitre précédent, il serait possible de dégager chaque année un bénéfice permettant de financer le développement d'actions communes. Ce bénéfice pourrait également servir de base pour solliciter des cofinancements et ainsi mettre en œuvre des actions plus ambitieuses. Par ailleurs, les actions de sobriété permettraient de réduire la consommation d'énergie au sein de la CEL et, par conséquent, de dégager des surplus d'électricité supplémentaires pouvant être valorisés par la vente. Un cercle vertueux pourrait ainsi se mettre en place, dans lequel les économies d'énergie contribueraient à générer de nouvelles ressources pour la CEL.\n\nLes actions présentées ont reçu un accueil favorable de la part des participant·es. Il s'agit d'un premier signal encourageant quant à leur potentiel de développement futur. Les retours et les propositions recueillis sont présentés ci-dessous selon les trois axes thématiques abordés durant l'atelier.\n\n### **Coordination et communication interne**\n\nLe premier enjeu pour la CEL est de mettre en place des canaux de communication internes permettant de soutenir son propre développement, mais aussi de diffuser des bonnes pratiques, par exemple concernant les moments les plus propices à la consommation d'électricité. Trois premières pistes ont été proposées, puis complétées par d'autres idées et discutées avec les participant·es :\n\n- **Un groupe WhatsApp commun.** Par rapport à d'autres systèmes équivalents, WhatsApp a été privilégié en raison de son utilisation déjà largement répandue. Des groupes existent déjà à l'échelle de certains immeubles et cette pratique pourrait être généralisée. La création d'un groupe à l'échelle de la CEL suscite également de l'intérêt, mais certaines réticences ont été exprimées, notamment par crainte d'un flux trop important de messages. Des règles claires de fonctionnement et de modération seraient donc nécessaires.\n- **Une sensibilisation ménage par ménage**, sous la forme de discussions d'environ deux heures.\n- **Un local de quartier**, qui pourrait accueillir des animations et des discussions.\n- **Un système d'information dans les écoles**, permettant aux enfants de transmettre ensuite les informations à leurs parents.\n- **Une communication écrite**, notamment par voie d'affichage ou dans la gazette du quartier.\n- **Une boîte à idées** dans les halls d'entrée des immeubles.\n- **Une campagne de sensibilisation** pour encourager une consommation plus sobre.\n- **Une communication via Sinergy**, afin de relayer les informations auprès des membres de la CEL.\n- **Un café autour de la facture CEL**, permettant notamment d'expliquer son fonctionnement et de répondre aux questions des membres.\n\nConcernant les thèmes à communiquer, les participant·es ont notamment mentionné le besoin de mieux comprendre les factures et leur fonctionnement. Il a également été souligné l'importance d'adapter les messages aux différents publics, notamment aux plus jeunes. Enfin, la participation aux différents canaux de communication devrait rester volontaire.\n\n### **Sobriété**\n\nLe deuxième axe concerne les actions permettant de mutualiser des services et des équipements afin de réduire les consommations d'énergie et de ressources. Plusieurs pistes ont été proposées et discutées :\n\n- **La mise à disposition de moyens de mobilité partagés**, tels qu'une petite voiture, un vélo cargo ou des vélos classiques.\n- **Le partage de voitures privées ou collectives.** Cette option pourrait notamment être intéressante à développer à l'échelle des immeubles.\n- **La création d'une bibliothèque d'objets**, à l'échelle du quartier ou d'un immeuble. Cette proposition semble particulièrement intéressante pour favoriser le partage d'équipements peu utilisés.\n- **Le développement d'une offre alimentaire locale**, par exemple sous la forme de paniers de légumes, d'un mini-marché ou d'un magasin autogéré. Pour la distribution de paniers de légumes, il serait notamment nécessaire de disposer d'un lieu de dépôt adapté.\n\nIl convient de souligner que les actions de communication présentées dans l'axe précédent pourraient également contribuer à cet objectif, en sensibilisant les membres et en encourageant l'adoption de comportements plus sobres.\n\nA COMPLETER : JM, j'ai peu d'informations sur les éléments figurant sur le poster, mais tu en as peut-être davantage à l'oral.\n\n### **Flexibilité**\n\nLe troisième axe porte sur la flexibilité, c'est-à-dire la capacité à adapter les consommations aux périodes de production d'électricité, mais également à disposer de l'énergie produite par la CEL lorsque celle-ci ne produit pas suffisamment. Cela implique notamment de réfléchir à des solutions de stockage. Plusieurs pistes ont été proposées, complétées par d'autres idées et discutées :\n\n- **Un canal d'information sur les moments optimaux de consommation**, permettant aux membres de savoir quand privilégier l'utilisation de leurs équipements électriques (voir également les propositions de l'axe consacré à la communication).\n- **L'installation de bornes de recharge pour véhicules électriques**, qui pourraient également jouer un rôle de stockage et de flexibilité. Il serait intéressant de profiter des travaux déjà planifiés dans le quartier, par exemple pour les canalisations, afin d'anticiper leur installation. Ces places de recharge pourraient également être utilisées en journée par des personnes venant travailler dans le quartier. Il conviendrait alors de réfléchir à une tarification différenciée entre les membres du quartier et les utilisateurs externes.\n- **Le stockage virtuel de l'énergie.** Ce système reste encore peu connu et nécessiterait d'être davantage clarifié. Son coût d'entrée serait notamment relativement élevé. Il pourrait donc être intéressant d'étudier une solution équivalente en collaboration avec Sinergy, par exemple en explorant des possibilités de valorisation de capacités de stockage dans les barrages hydroélectriques.\n- **La mise en place d'un Energy Management System (EMS)**, permettant de piloter intelligemment les consommations d'électricité en fonction de la production et des besoins.\n- **Batterie dans les immeuble ou chez des particulier.** Certains immeubles disposent déjà de batteries, tout comme quelques particuliers qui en possèdent dans leur garage. À l'échelle du quartier, l'installation d'une batterie commune ne semble a priori pas envisageable, cette possibilité ayant déjà été étudiée avec Sinergy. Les batteries Evolium, qui présentent notamment l'avantage d'être réparables, pourraient toutefois constituer une piste intéressante.\n\nLa sobriété prendrait une dimension supplémentaire si la CEL disposait d'un système de stockage. En effet, l'électricité économisée pourrait alors être valorisée de différentes manières : vendue immédiatement, stockée pour être revendue ultérieurement à un moment où les prix sont plus intéressants, ou conservée pour couvrir les pics de consommation internes à la CEL. Il s'agirait ainsi d'arbitrer entre consommation interne et vente sur le réseau, en fonction des prix de l'électricité et des besoins du quartier.\n\n# **Suite**\n\nLe dernier atelier du cycle aura lieu le XX décembre. Il permettra d'approfondir les opportunités de développement de la CEL, en abordant principalement trois thèmes : la gouvernance, la collaboration avec Sinergy et les prochaines étapes.\n\nSur la base des résultats de ces trois ateliers, une proposition pour la mise sur pied de la CEL sera ensuite élaborée d'ici janvier.",
+    "idtag": null,
+    "iddocumentation": "126%%%68%%%Ergebniss___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "109",
+    "trad": "Workshop 1: Présentation et premier pas pour la CEL",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL64%%%5%%%Schritt___Ebene%%%Workshop 1: Einführung und erste Schritte zur CEL",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "110",
+    "trad": "Workshop 2: Portage et actions de la CEL",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL65%%%5%%%Schritt___Ebene%%%Workshop 2: Trägerschaft und Aktivitäten der CEL",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "111",
+    "trad": "Développer les lignes directrices d'une formation pour politicien.nes et technicien.nes.",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": "LLL130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "112",
+    "trad": "Die Massnahmen werden auf mehreren Ebenen strukturiert und kategorisiert: Handlungsfelder, Ziele, Themen, Aktionen, Massnahmen und Umsetzung. In einem ersten Schritt liegt der Fokus auf zwei Zielen: «Optimierung der Nutzung des Gebäudebestands» und «Bedarfsgerecht und ressourcenschonend sanieren und bauen».",
+    "idtag": null,
+    "iddocumentation": "129%%%108%%%Bericht___Dokumentation",
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "113",
+    "trad": "Description\\_\\_\\_Documentation",
+    "idtag": "40%%%Beschreibung___Dokumentation",
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "114",
+    "trad": "Organisme\\_\\_\\_Niveau",
+    "idtag": "1%%%Organisme___Ebene",
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "115",
+    "trad": "Projet\\_\\_\\_Niveau",
+    "idtag": "2%%%Projekt___Ebene",
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": null,
+    "data": null
+  },
+  {
+    "idtrad": "116",
+    "trad": "",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": "fr",
+    "idlien": null,
+    "idfichier": "36",
+    "data": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/mJI3368VCXYzD9M6YRtdhteEVu8E18Cw_6658fe06c663f847f5e13c730029ff7dd7d97ec88bb9437cc4eb4c9364136763.png, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/mJI3368VCXYzD9M6YRtdhteEVu8E18Cw_6658fe06c663f847f5e13c730029ff7dd7d97ec88bb9437cc4eb4c9364136763.png, 21, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/mJI3368VCXYzD9M6YRtdhteEVu8E18Cw_6658fe06c663f847f5e13c730029ff7dd7d97ec88bb9437cc4eb4c9364136763.png, 48, 48, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/mJI3368VCXYzD9M6YRtdhteEVu8E18Cw_6658fe06c663f847f5e13c730029ff7dd7d97ec88bb9437cc4eb4c9364136763.png, 300, 160, image.png, mJI3368VCXYzD9M6YRtdhteEVu8E18Cw_6658fe06c663f847f5e13c730029ff7dd7d97ec88bb9437cc4eb4c9364136763.png, 8201, image/png, True, 319, 54, 2026-12-09T14:49:30.997383+00:00"
+  },
+  {
+    "idtrad": "117",
+    "trad": "",
+    "idtag": null,
+    "iddocumentation": null,
+    "langue": null,
+    "idlien": null,
+    "idfichier": "37",
+    "data": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/K9OrnuxTVzNR0tJmZCAZURQPb7HoiGcr_ae4a80ab99db05d4ba7fc888e9df80f186a1c6b6e447cd8046ed6c612ce08217.png, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/K9OrnuxTVzNR0tJmZCAZURQPb7HoiGcr_ae4a80ab99db05d4ba7fc888e9df80f186a1c6b6e447cd8046ed6c612ce08217.png, 21, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/K9OrnuxTVzNR0tJmZCAZURQPb7HoiGcr_ae4a80ab99db05d4ba7fc888e9df80f186a1c6b6e447cd8046ed6c612ce08217.png, 48, 48, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/K9OrnuxTVzNR0tJmZCAZURQPb7HoiGcr_ae4a80ab99db05d4ba7fc888e9df80f186a1c6b6e447cd8046ed6c612ce08217.png, 300, 160, image.png, K9OrnuxTVzNR0tJmZCAZURQPb7HoiGcr_ae4a80ab99db05d4ba7fc888e9df80f186a1c6b6e447cd8046ed6c612ce08217.png, 13832, image/png, True, 180, 86, 2026-12-09T14:50:48.149726+00:00"
+  }
+]
