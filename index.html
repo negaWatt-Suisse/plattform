@@ -1,12 +1,135 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>négaWatt Suisse</title>
+
+    <title>Projekt Link – Netzwerk Suffizienz Schweiz</title>
+
+    <meta name="description" content="Projektübersicht Netzwerk Suffizienz Schweiz und négaWatt-CH">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Bibliothèques pour afficher la documentation Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+
+    <!-- Application JavaScript -->
+    <script defer src="js/app.js"></script>
 </head>
+
 <body>
-    <h1>Bonjour !</h1>
-    <p>Bienvenue sur le site de négaWatt Suisse.</p>
+
+    <main class="app-container">
+
+        <!-- En-tête et logo de l'organisation -->
+        <header id="organization-header">
+
+            <div id="organization-logo"></div>
+
+            <div id="organization-title"></div>
+
+        </header>
+
+
+        <!-- Barre de navigation principale -->
+        <section class="main-header">
+
+            <div class="header-title">
+                <h1>Projekt Link</h1>
+            </div>
+
+            <div class="header-controls">
+
+                <!-- Choix de l'organisation -->
+                <div class="control-group" id="organization-navigation">
+
+                    <button data-organization="netzwerk" class="active">
+                        Netzwerk
+                    </button>
+
+                    <button data-organization="negawatt-ch">
+                        négaWatt-CH
+                    </button>
+
+                </div>
+
+
+                <!-- Choix de confidentialité -->
+                <div class="control-group" id="privacy-navigation">
+
+                    <button data-privacy="private" class="active">
+                        Privat
+                    </button>
+
+                    <button data-privacy="public">
+                        Öffentlich
+                    </button>
+
+                </div>
+
+
+                <!-- Choix de langue -->
+                <div class="control-group" id="language-navigation">
+
+                    <button data-language="de" class="active">
+                        DE
+                    </button>
+
+                    <button data-language="fr">
+                        FR
+                    </button>
+
+                    <button data-language="it">
+                        IT
+                    </button>
+
+                    <button data-language="en">
+                        EN
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Navigation par catégories -->
+        <nav id="main-navigation">
+
+            <div id="navigation-akteur"></div>
+
+            <div id="navigation-projekttype"></div>
+
+            <div id="navigation-sektor"></div>
+
+        </nav>
+
+
+        <!-- Contenu principal -->
+        <section id="main-content">
+
+            <div class="loading">
+                Daten werden geladen ...
+            </div>
+
+        </section>
+
+
+        <!-- Pied de page -->
+        <footer id="main-footer">
+
+        </footer>
+
+    </main>
+
+
+    <noscript>
+        Diese Anwendung benötigt JavaScript.
+    </noscript>
+
 </body>
+
 </html>
