@@ -1,0 +1,1250 @@
+[
+  {
+    "idtag": "1%%%Organisme___Ebene",
+    "ordre": "1",
+    "langue": "de",
+    "tag": "Organisme___Ebene"
+  },
+  {
+    "idtag": "1%%%Organisme___Ebene",
+    "ordre": "1",
+    "langue": "en",
+    "tag": "Organisme___Ebene"
+  },
+  {
+    "idtag": "1%%%Organisme___Ebene",
+    "ordre": "1",
+    "langue": "fr",
+    "tag": "Organisme\\_\\_\\_Niveau"
+  },
+  {
+    "idtag": "1%%%Organisme___Ebene",
+    "ordre": "1",
+    "langue": "it",
+    "tag": "Ciao"
+  },
+  {
+    "idtag": "2%%%Projekt___Ebene",
+    "ordre": "2",
+    "langue": "de",
+    "tag": "Projekt___Ebene"
+  },
+  {
+    "idtag": "2%%%Projekt___Ebene",
+    "ordre": "2",
+    "langue": "en",
+    "tag": "Projekt___Ebene"
+  },
+  {
+    "idtag": "2%%%Projekt___Ebene",
+    "ordre": "2",
+    "langue": "fr",
+    "tag": "Projet\\_\\_\\_Niveau"
+  },
+  {
+    "idtag": "2%%%Projekt___Ebene",
+    "ordre": "2",
+    "langue": "it",
+    "tag": "Projekt___Ebene"
+  },
+  {
+    "idtag": "3%%%Module___Ebene",
+    "ordre": "3",
+    "langue": "de",
+    "tag": "Module___Ebene"
+  },
+  {
+    "idtag": "3%%%Module___Ebene",
+    "ordre": "3",
+    "langue": "en",
+    "tag": "Module___Ebene"
+  },
+  {
+    "idtag": "3%%%Module___Ebene",
+    "ordre": "3",
+    "langue": "fr",
+    "tag": "Module___Ebene"
+  },
+  {
+    "idtag": "3%%%Module___Ebene",
+    "ordre": "3",
+    "langue": "it",
+    "tag": "Module___Ebene"
+  },
+  {
+    "idtag": "4%%%Aktivität___Ebene",
+    "ordre": "4",
+    "langue": "de",
+    "tag": "Aktivität___Ebene"
+  },
+  {
+    "idtag": "4%%%Aktivität___Ebene",
+    "ordre": "4",
+    "langue": "en",
+    "tag": "Aktivität___Ebene"
+  },
+  {
+    "idtag": "4%%%Aktivität___Ebene",
+    "ordre": "4",
+    "langue": "fr",
+    "tag": "Aktivität___Ebene"
+  },
+  {
+    "idtag": "4%%%Aktivität___Ebene",
+    "ordre": "4",
+    "langue": "it",
+    "tag": "Aktivität___Ebene"
+  },
+  {
+    "idtag": "5%%%Schritt___Ebene",
+    "ordre": "5",
+    "langue": "de",
+    "tag": "Schritt___Ebene"
+  },
+  {
+    "idtag": "5%%%Schritt___Ebene",
+    "ordre": "5",
+    "langue": "en",
+    "tag": "Schritt___Ebene"
+  },
+  {
+    "idtag": "5%%%Schritt___Ebene",
+    "ordre": "5",
+    "langue": "fr",
+    "tag": "Schritt___Ebene"
+  },
+  {
+    "idtag": "5%%%Schritt___Ebene",
+    "ordre": "5",
+    "langue": "it",
+    "tag": "Schritt___Ebene"
+  },
+  {
+    "idtag": "7%%%Stiftung___Finanzierung",
+    "ordre": "1",
+    "langue": "de",
+    "tag": "Stiftung___Finanzierung"
+  },
+  {
+    "idtag": "7%%%Stiftung___Finanzierung",
+    "ordre": "1",
+    "langue": "en",
+    "tag": "Stiftung___Finanzierung"
+  },
+  {
+    "idtag": "7%%%Stiftung___Finanzierung",
+    "ordre": "1",
+    "langue": "fr",
+    "tag": "Stiftung___Finanzierung"
+  },
+  {
+    "idtag": "7%%%Stiftung___Finanzierung",
+    "ordre": "1",
+    "langue": "it",
+    "tag": "Stiftung___Finanzierung"
+  },
+  {
+    "idtag": "8%%%Mandat___Finanzierung",
+    "ordre": "2",
+    "langue": "de",
+    "tag": "Mandat___Finanzierung"
+  },
+  {
+    "idtag": "8%%%Mandat___Finanzierung",
+    "ordre": "2",
+    "langue": "en",
+    "tag": "Mandat___Finanzierung"
+  },
+  {
+    "idtag": "8%%%Mandat___Finanzierung",
+    "ordre": "2",
+    "langue": "fr",
+    "tag": "Mandat___Finanzierung"
+  },
+  {
+    "idtag": "8%%%Mandat___Finanzierung",
+    "ordre": "2",
+    "langue": "it",
+    "tag": "Mandat___Finanzierung"
+  },
+  {
+    "idtag": "9%%%Verwaltung-Gemeinde___Akteur",
+    "ordre": "1",
+    "langue": "de",
+    "tag": "Verwaltung-Gemeinde___Akteur"
+  },
+  {
+    "idtag": "9%%%Verwaltung-Gemeinde___Akteur",
+    "ordre": "1",
+    "langue": "en",
+    "tag": "Verwaltung-Gemeinde___Akteur"
+  },
+  {
+    "idtag": "9%%%Verwaltung-Gemeinde___Akteur",
+    "ordre": "1",
+    "langue": "fr",
+    "tag": "Verwaltung-Gemeinde___Akteur"
+  },
+  {
+    "idtag": "9%%%Verwaltung-Gemeinde___Akteur",
+    "ordre": "1",
+    "langue": "it",
+    "tag": "Verwaltung-Gemeinde___Akteur"
+  },
+  {
+    "idtag": "65%%%Verwaltung-Kanton___Akteur",
+    "ordre": "2",
+    "langue": "de",
+    "tag": "Verwaltung-Kanton___Akteur"
+  },
+  {
+    "idtag": "65%%%Verwaltung-Kanton___Akteur",
+    "ordre": "2",
+    "langue": "en",
+    "tag": "Verwaltung-Kanton___Akteur"
+  },
+  {
+    "idtag": "65%%%Verwaltung-Kanton___Akteur",
+    "ordre": "2",
+    "langue": "fr",
+    "tag": "Verwaltung-Kanton___Akteur"
+  },
+  {
+    "idtag": "65%%%Verwaltung-Kanton___Akteur",
+    "ordre": "2",
+    "langue": "it",
+    "tag": "Verwaltung-Kanton___Akteur"
+  },
+  {
+    "idtag": "66%%%Verwaltung-Bund___Akteur",
+    "ordre": "3",
+    "langue": "de",
+    "tag": "Verwaltung-Bund___Akteur"
+  },
+  {
+    "idtag": "66%%%Verwaltung-Bund___Akteur",
+    "ordre": "3",
+    "langue": "en",
+    "tag": "Verwaltung-Bund___Akteur"
+  },
+  {
+    "idtag": "66%%%Verwaltung-Bund___Akteur",
+    "ordre": "3",
+    "langue": "fr",
+    "tag": "Verwaltung-Bund___Akteur"
+  },
+  {
+    "idtag": "66%%%Verwaltung-Bund___Akteur",
+    "ordre": "3",
+    "langue": "it",
+    "tag": "Verwaltung-Bund___Akteur"
+  },
+  {
+    "idtag": "10%%%Politik___Akteur",
+    "ordre": "4",
+    "langue": "de",
+    "tag": "Politik___Akteur"
+  },
+  {
+    "idtag": "10%%%Politik___Akteur",
+    "ordre": "4",
+    "langue": "en",
+    "tag": "Politik___Akteur"
+  },
+  {
+    "idtag": "10%%%Politik___Akteur",
+    "ordre": "4",
+    "langue": "fr",
+    "tag": "Politik___Akteur"
+  },
+  {
+    "idtag": "10%%%Politik___Akteur",
+    "ordre": "4",
+    "langue": "it",
+    "tag": "Politik___Akteur"
+  },
+  {
+    "idtag": "11%%%Energie Anbieter___Akteur",
+    "ordre": "5",
+    "langue": "de",
+    "tag": "Energie Anbieter___Akteur"
+  },
+  {
+    "idtag": "11%%%Energie Anbieter___Akteur",
+    "ordre": "5",
+    "langue": "en",
+    "tag": "Energie Anbieter___Akteur"
+  },
+  {
+    "idtag": "11%%%Energie Anbieter___Akteur",
+    "ordre": "5",
+    "langue": "fr",
+    "tag": "Energie Anbieter___Akteur"
+  },
+  {
+    "idtag": "11%%%Energie Anbieter___Akteur",
+    "ordre": "5",
+    "langue": "it",
+    "tag": "Energie Anbieter___Akteur"
+  },
+  {
+    "idtag": "111%%%Halböffentlicherakteure___Akteur",
+    "ordre": "6",
+    "langue": "de",
+    "tag": "Halböffentlicherakteure___Akteur"
+  },
+  {
+    "idtag": "111%%%Halböffentlicherakteure___Akteur",
+    "ordre": "6",
+    "langue": "en",
+    "tag": "Halböffentlicherakteure___Akteur"
+  },
+  {
+    "idtag": "111%%%Halböffentlicherakteure___Akteur",
+    "ordre": "6",
+    "langue": "fr",
+    "tag": "Halböffentlicherakteure___Akteur"
+  },
+  {
+    "idtag": "111%%%Halböffentlicherakteure___Akteur",
+    "ordre": "6",
+    "langue": "it",
+    "tag": "Halböffentlicherakteure___Akteur"
+  },
+  {
+    "idtag": "12%%%NGOs___Akteur",
+    "ordre": "7",
+    "langue": "de",
+    "tag": "NGOs___Akteur"
+  },
+  {
+    "idtag": "12%%%NGOs___Akteur",
+    "ordre": "7",
+    "langue": "en",
+    "tag": "NGOs___Akteur"
+  },
+  {
+    "idtag": "12%%%NGOs___Akteur",
+    "ordre": "7",
+    "langue": "fr",
+    "tag": "NGOs___Akteur"
+  },
+  {
+    "idtag": "12%%%NGOs___Akteur",
+    "ordre": "7",
+    "langue": "it",
+    "tag": "NGOs___Akteur"
+  },
+  {
+    "idtag": "13%%%Beratungsbüro___Akteur",
+    "ordre": "8",
+    "langue": "de",
+    "tag": "Beratungsbüro___Akteur"
+  },
+  {
+    "idtag": "13%%%Beratungsbüro___Akteur",
+    "ordre": "8",
+    "langue": "en",
+    "tag": "Beratungsbüro___Akteur"
+  },
+  {
+    "idtag": "13%%%Beratungsbüro___Akteur",
+    "ordre": "8",
+    "langue": "fr",
+    "tag": "Beratungsbüro___Akteur"
+  },
+  {
+    "idtag": "13%%%Beratungsbüro___Akteur",
+    "ordre": "8",
+    "langue": "it",
+    "tag": "Beratungsbüro___Akteur"
+  },
+  {
+    "idtag": "14%%%Wissenschaft___Akteur",
+    "ordre": "9",
+    "langue": "de",
+    "tag": "Wissenschaft___Akteur"
+  },
+  {
+    "idtag": "14%%%Wissenschaft___Akteur",
+    "ordre": "9",
+    "langue": "en",
+    "tag": "Wissenschaft___Akteur"
+  },
+  {
+    "idtag": "14%%%Wissenschaft___Akteur",
+    "ordre": "9",
+    "langue": "fr",
+    "tag": "Wissenschaft___Akteur"
+  },
+  {
+    "idtag": "14%%%Wissenschaft___Akteur",
+    "ordre": "9",
+    "langue": "it",
+    "tag": "Wissenschaft___Akteur"
+  },
+  {
+    "idtag": "15%%%Haushalt___Akteur",
+    "ordre": "10",
+    "langue": "de",
+    "tag": "Haushalt___Akteur"
+  },
+  {
+    "idtag": "15%%%Haushalt___Akteur",
+    "ordre": "10",
+    "langue": "en",
+    "tag": "Haushalt___Akteur"
+  },
+  {
+    "idtag": "15%%%Haushalt___Akteur",
+    "ordre": "10",
+    "langue": "fr",
+    "tag": "Haushalt___Akteur"
+  },
+  {
+    "idtag": "15%%%Haushalt___Akteur",
+    "ordre": "10",
+    "langue": "it",
+    "tag": "Haushalt___Akteur"
+  },
+  {
+    "idtag": "40%%%Beschreibung___Dokumentation",
+    "ordre": "1",
+    "langue": "de",
+    "tag": "Beschreibung___Dokumentation"
+  },
+  {
+    "idtag": "40%%%Beschreibung___Dokumentation",
+    "ordre": "1",
+    "langue": "en",
+    "tag": "Beschreibung___Dokumentation"
+  },
+  {
+    "idtag": "40%%%Beschreibung___Dokumentation",
+    "ordre": "1",
+    "langue": "fr",
+    "tag": "Description\\_\\_\\_Documentation"
+  },
+  {
+    "idtag": "40%%%Beschreibung___Dokumentation",
+    "ordre": "1",
+    "langue": "it",
+    "tag": "Beschreibung___Dokumentation"
+  },
+  {
+    "idtag": "41%%%Slogan___Dokumentation",
+    "ordre": "2",
+    "langue": "de",
+    "tag": "Slogan___Dokumentation"
+  },
+  {
+    "idtag": "41%%%Slogan___Dokumentation",
+    "ordre": "2",
+    "langue": "en",
+    "tag": "Slogan___Dokumentation"
+  },
+  {
+    "idtag": "41%%%Slogan___Dokumentation",
+    "ordre": "2",
+    "langue": "fr",
+    "tag": "Slogan___Dokumentation"
+  },
+  {
+    "idtag": "41%%%Slogan___Dokumentation",
+    "ordre": "2",
+    "langue": "it",
+    "tag": "Slogan___Dokumentation"
+  },
+  {
+    "idtag": "43%%%Ziel___Dokumentation",
+    "ordre": "3",
+    "langue": "de",
+    "tag": "Ziel___Dokumentation"
+  },
+  {
+    "idtag": "43%%%Ziel___Dokumentation",
+    "ordre": "3",
+    "langue": "en",
+    "tag": "Ziel___Dokumentation"
+  },
+  {
+    "idtag": "43%%%Ziel___Dokumentation",
+    "ordre": "3",
+    "langue": "fr",
+    "tag": "Ziel___Dokumentation"
+  },
+  {
+    "idtag": "43%%%Ziel___Dokumentation",
+    "ordre": "3",
+    "langue": "it",
+    "tag": "Ziel___Dokumentation"
+  },
+  {
+    "idtag": "68%%%Ergebniss___Dokumentation",
+    "ordre": "4",
+    "langue": "de",
+    "tag": "Ergebniss___Dokumentation"
+  },
+  {
+    "idtag": "68%%%Ergebniss___Dokumentation",
+    "ordre": "4",
+    "langue": "en",
+    "tag": "Ergebniss___Dokumentation"
+  },
+  {
+    "idtag": "68%%%Ergebniss___Dokumentation",
+    "ordre": "4",
+    "langue": "fr",
+    "tag": "Ergebniss___Dokumentation"
+  },
+  {
+    "idtag": "68%%%Ergebniss___Dokumentation",
+    "ordre": "4",
+    "langue": "it",
+    "tag": "Ergebniss___Dokumentation"
+  },
+  {
+    "idtag": "108%%%Bericht___Dokumentation",
+    "ordre": "5",
+    "langue": "de",
+    "tag": "Bericht___Dokumentation"
+  },
+  {
+    "idtag": "108%%%Bericht___Dokumentation",
+    "ordre": "5",
+    "langue": "en",
+    "tag": "Bericht___Dokumentation"
+  },
+  {
+    "idtag": "108%%%Bericht___Dokumentation",
+    "ordre": "5",
+    "langue": "fr",
+    "tag": "Bericht___Dokumentation"
+  },
+  {
+    "idtag": "108%%%Bericht___Dokumentation",
+    "ordre": "5",
+    "langue": "it",
+    "tag": "Bericht___Dokumentation"
+  },
+  {
+    "idtag": "110%%%Notiz___Dokumentation",
+    "ordre": "6",
+    "langue": "de",
+    "tag": "Notiz___Dokumentation"
+  },
+  {
+    "idtag": "110%%%Notiz___Dokumentation",
+    "ordre": "6",
+    "langue": "en",
+    "tag": "Notiz___Dokumentation"
+  },
+  {
+    "idtag": "110%%%Notiz___Dokumentation",
+    "ordre": "6",
+    "langue": "fr",
+    "tag": "Notiz___Dokumentation"
+  },
+  {
+    "idtag": "110%%%Notiz___Dokumentation",
+    "ordre": "6",
+    "langue": "it",
+    "tag": "Notiz___Dokumentation"
+  },
+  {
+    "idtag": "44%%%Umsetzung___Projekttype",
+    "ordre": "1",
+    "langue": "de",
+    "tag": "Umsetzung___Projekttype"
+  },
+  {
+    "idtag": "44%%%Umsetzung___Projekttype",
+    "ordre": "1",
+    "langue": "en",
+    "tag": "Umsetzung___Projekttype"
+  },
+  {
+    "idtag": "44%%%Umsetzung___Projekttype",
+    "ordre": "1",
+    "langue": "fr",
+    "tag": "Umsetzung___Projekttype"
+  },
+  {
+    "idtag": "44%%%Umsetzung___Projekttype",
+    "ordre": "1",
+    "langue": "it",
+    "tag": "Umsetzung___Projekttype"
+  },
+  {
+    "idtag": "45%%%Legetimität___Projekttype",
+    "ordre": "2",
+    "langue": "de",
+    "tag": "Legetimität___Projekttype"
+  },
+  {
+    "idtag": "45%%%Legetimität___Projekttype",
+    "ordre": "2",
+    "langue": "en",
+    "tag": "Legetimität___Projekttype"
+  },
+  {
+    "idtag": "45%%%Legetimität___Projekttype",
+    "ordre": "2",
+    "langue": "fr",
+    "tag": "Legetimität___Projekttype"
+  },
+  {
+    "idtag": "45%%%Legetimität___Projekttype",
+    "ordre": "2",
+    "langue": "it",
+    "tag": "Legetimität___Projekttype"
+  },
+  {
+    "idtag": "46%%%Konsultation___Projekttype",
+    "ordre": "3",
+    "langue": "de",
+    "tag": "Konsultation___Projekttype"
+  },
+  {
+    "idtag": "46%%%Konsultation___Projekttype",
+    "ordre": "3",
+    "langue": "en",
+    "tag": "Konsultation___Projekttype"
+  },
+  {
+    "idtag": "46%%%Konsultation___Projekttype",
+    "ordre": "3",
+    "langue": "fr",
+    "tag": "Konsultation___Projekttype"
+  },
+  {
+    "idtag": "46%%%Konsultation___Projekttype",
+    "ordre": "3",
+    "langue": "it",
+    "tag": "Konsultation___Projekttype"
+  },
+  {
+    "idtag": "47%%%Ausbildung___Projekttype",
+    "ordre": "4",
+    "langue": "de",
+    "tag": "Ausbildung___Projekttype"
+  },
+  {
+    "idtag": "47%%%Ausbildung___Projekttype",
+    "ordre": "4",
+    "langue": "en",
+    "tag": "Ausbildung___Projekttype"
+  },
+  {
+    "idtag": "47%%%Ausbildung___Projekttype",
+    "ordre": "4",
+    "langue": "fr",
+    "tag": "Ausbildung___Projekttype"
+  },
+  {
+    "idtag": "47%%%Ausbildung___Projekttype",
+    "ordre": "4",
+    "langue": "it",
+    "tag": "Ausbildung___Projekttype"
+  },
+  {
+    "idtag": "100%%%Dokumentation___Projekttype",
+    "ordre": "5",
+    "langue": "de",
+    "tag": "Dokumentation___Projekttype"
+  },
+  {
+    "idtag": "100%%%Dokumentation___Projekttype",
+    "ordre": "5",
+    "langue": "en",
+    "tag": "Dokumentation___Projekttype"
+  },
+  {
+    "idtag": "100%%%Dokumentation___Projekttype",
+    "ordre": "5",
+    "langue": "fr",
+    "tag": "Dokumentation___Projekttype"
+  },
+  {
+    "idtag": "100%%%Dokumentation___Projekttype",
+    "ordre": "5",
+    "langue": "it",
+    "tag": "Dokumentation___Projekttype"
+  },
+  {
+    "idtag": "48%%%Koordination und Plattform___Projekttype",
+    "ordre": "6",
+    "langue": "de",
+    "tag": "Koordination und Plattform___Projekttype"
+  },
+  {
+    "idtag": "48%%%Koordination und Plattform___Projekttype",
+    "ordre": "6",
+    "langue": "en",
+    "tag": "Koordination und Plattform___Projekttype"
+  },
+  {
+    "idtag": "48%%%Koordination und Plattform___Projekttype",
+    "ordre": "6",
+    "langue": "fr",
+    "tag": "Koordination und Plattform___Projekttype"
+  },
+  {
+    "idtag": "48%%%Koordination und Plattform___Projekttype",
+    "ordre": "6",
+    "langue": "it",
+    "tag": "Koordination und Plattform___Projekttype"
+  },
+  {
+    "idtag": "49%%%Pilot___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Pilot___Werkzeug"
+  },
+  {
+    "idtag": "49%%%Pilot___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Pilot___Werkzeug"
+  },
+  {
+    "idtag": "49%%%Pilot___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Pilot___Werkzeug"
+  },
+  {
+    "idtag": "49%%%Pilot___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Pilot___Werkzeug"
+  },
+  {
+    "idtag": "50%%%Umsetzungsbegleitung___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Umsetzungsbegleitung___Werkzeug"
+  },
+  {
+    "idtag": "50%%%Umsetzungsbegleitung___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Umsetzungsbegleitung___Werkzeug"
+  },
+  {
+    "idtag": "50%%%Umsetzungsbegleitung___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Umsetzungsbegleitung___Werkzeug"
+  },
+  {
+    "idtag": "50%%%Umsetzungsbegleitung___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Umsetzungsbegleitung___Werkzeug"
+  },
+  {
+    "idtag": "51%%%Strategie___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Strategie___Werkzeug"
+  },
+  {
+    "idtag": "51%%%Strategie___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Strategie___Werkzeug"
+  },
+  {
+    "idtag": "51%%%Strategie___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Strategie___Werkzeug"
+  },
+  {
+    "idtag": "51%%%Strategie___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Strategie___Werkzeug"
+  },
+  {
+    "idtag": "52%%%Analyse___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Analyse___Werkzeug"
+  },
+  {
+    "idtag": "52%%%Analyse___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Analyse___Werkzeug"
+  },
+  {
+    "idtag": "52%%%Analyse___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Analyse___Werkzeug"
+  },
+  {
+    "idtag": "52%%%Analyse___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Analyse___Werkzeug"
+  },
+  {
+    "idtag": "53%%%Dokumentation und Datenbank___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Dokumentation und Datenbank___Werkzeug"
+  },
+  {
+    "idtag": "53%%%Dokumentation und Datenbank___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Dokumentation und Datenbank___Werkzeug"
+  },
+  {
+    "idtag": "53%%%Dokumentation und Datenbank___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Dokumentation und Datenbank___Werkzeug"
+  },
+  {
+    "idtag": "53%%%Dokumentation und Datenbank___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Dokumentation und Datenbank___Werkzeug"
+  },
+  {
+    "idtag": "54%%%Modelierung___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Modelierung___Werkzeug"
+  },
+  {
+    "idtag": "54%%%Modelierung___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Modelierung___Werkzeug"
+  },
+  {
+    "idtag": "54%%%Modelierung___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Modelierung___Werkzeug"
+  },
+  {
+    "idtag": "54%%%Modelierung___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Modelierung___Werkzeug"
+  },
+  {
+    "idtag": "55%%%Argumentär___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Argumentär___Werkzeug"
+  },
+  {
+    "idtag": "55%%%Argumentär___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Argumentär___Werkzeug"
+  },
+  {
+    "idtag": "55%%%Argumentär___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Argumentär___Werkzeug"
+  },
+  {
+    "idtag": "55%%%Argumentär___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Argumentär___Werkzeug"
+  },
+  {
+    "idtag": "56%%%Fragebogen___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Fragebogen___Werkzeug"
+  },
+  {
+    "idtag": "56%%%Fragebogen___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Fragebogen___Werkzeug"
+  },
+  {
+    "idtag": "56%%%Fragebogen___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Fragebogen___Werkzeug"
+  },
+  {
+    "idtag": "56%%%Fragebogen___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Fragebogen___Werkzeug"
+  },
+  {
+    "idtag": "57%%%Bilateral___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Bilateral___Werkzeug"
+  },
+  {
+    "idtag": "57%%%Bilateral___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Bilateral___Werkzeug"
+  },
+  {
+    "idtag": "57%%%Bilateral___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Bilateral___Werkzeug"
+  },
+  {
+    "idtag": "57%%%Bilateral___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Bilateral___Werkzeug"
+  },
+  {
+    "idtag": "58%%%Workshop___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Workshop___Werkzeug"
+  },
+  {
+    "idtag": "58%%%Workshop___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Workshop___Werkzeug"
+  },
+  {
+    "idtag": "58%%%Workshop___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Workshop___Werkzeug"
+  },
+  {
+    "idtag": "58%%%Workshop___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Workshop___Werkzeug"
+  },
+  {
+    "idtag": "59%%%Flyers___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Flyers___Werkzeug"
+  },
+  {
+    "idtag": "59%%%Flyers___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Flyers___Werkzeug"
+  },
+  {
+    "idtag": "59%%%Flyers___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Flyers___Werkzeug"
+  },
+  {
+    "idtag": "59%%%Flyers___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Flyers___Werkzeug"
+  },
+  {
+    "idtag": "60%%%Konferenz___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Konferenz___Werkzeug"
+  },
+  {
+    "idtag": "60%%%Konferenz___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Konferenz___Werkzeug"
+  },
+  {
+    "idtag": "60%%%Konferenz___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Konferenz___Werkzeug"
+  },
+  {
+    "idtag": "60%%%Konferenz___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Konferenz___Werkzeug"
+  },
+  {
+    "idtag": "61%%%LinkedIn___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "LinkedIn___Werkzeug"
+  },
+  {
+    "idtag": "61%%%LinkedIn___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "LinkedIn___Werkzeug"
+  },
+  {
+    "idtag": "61%%%LinkedIn___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "LinkedIn___Werkzeug"
+  },
+  {
+    "idtag": "61%%%LinkedIn___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "LinkedIn___Werkzeug"
+  },
+  {
+    "idtag": "62%%%Homepage___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Homepage___Werkzeug"
+  },
+  {
+    "idtag": "62%%%Homepage___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Homepage___Werkzeug"
+  },
+  {
+    "idtag": "62%%%Homepage___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Homepage___Werkzeug"
+  },
+  {
+    "idtag": "62%%%Homepage___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Homepage___Werkzeug"
+  },
+  {
+    "idtag": "63%%%Newsletter___Werkzeug",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Newsletter___Werkzeug"
+  },
+  {
+    "idtag": "63%%%Newsletter___Werkzeug",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Newsletter___Werkzeug"
+  },
+  {
+    "idtag": "63%%%Newsletter___Werkzeug",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Newsletter___Werkzeug"
+  },
+  {
+    "idtag": "63%%%Newsletter___Werkzeug",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Newsletter___Werkzeug"
+  },
+  {
+    "idtag": "69%%%Prioritär 1___Homepage",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Prioritär 1___Homepage"
+  },
+  {
+    "idtag": "69%%%Prioritär 1___Homepage",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Prioritär 1___Homepage"
+  },
+  {
+    "idtag": "69%%%Prioritär 1___Homepage",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Prioritär 1___Homepage"
+  },
+  {
+    "idtag": "69%%%Prioritär 1___Homepage",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Prioritär 1___Homepage"
+  },
+  {
+    "idtag": "70%%%Prioritär 2___Homepage",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Prioritär 2___Homepage"
+  },
+  {
+    "idtag": "70%%%Prioritär 2___Homepage",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Prioritär 2___Homepage"
+  },
+  {
+    "idtag": "70%%%Prioritär 2___Homepage",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Prioritär 2___Homepage"
+  },
+  {
+    "idtag": "70%%%Prioritär 2___Homepage",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Prioritär 2___Homepage"
+  },
+  {
+    "idtag": "101%%%Webinar___Agenda",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Webinar___Agenda"
+  },
+  {
+    "idtag": "101%%%Webinar___Agenda",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Webinar___Agenda"
+  },
+  {
+    "idtag": "101%%%Webinar___Agenda",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Webinar___Agenda"
+  },
+  {
+    "idtag": "101%%%Webinar___Agenda",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Webinar___Agenda"
+  },
+  {
+    "idtag": "102%%%Anlass___Agenda",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Anlass___Agenda"
+  },
+  {
+    "idtag": "102%%%Anlass___Agenda",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Anlass___Agenda"
+  },
+  {
+    "idtag": "102%%%Anlass___Agenda",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Anlass___Agenda"
+  },
+  {
+    "idtag": "102%%%Anlass___Agenda",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Anlass___Agenda"
+  },
+  {
+    "idtag": "103%%%Landwirtschaft und Ernärung___Sektor",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Landwirtschaft und Ernärung___Sektor"
+  },
+  {
+    "idtag": "103%%%Landwirtschaft und Ernärung___Sektor",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Landwirtschaft und Ernärung___Sektor"
+  },
+  {
+    "idtag": "103%%%Landwirtschaft und Ernärung___Sektor",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Landwirtschaft und Ernärung___Sektor"
+  },
+  {
+    "idtag": "103%%%Landwirtschaft und Ernärung___Sektor",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Landwirtschaft und Ernärung___Sektor"
+  },
+  {
+    "idtag": "104%%%Gebäude___Sektor",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Gebäude___Sektor"
+  },
+  {
+    "idtag": "104%%%Gebäude___Sektor",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Gebäude___Sektor"
+  },
+  {
+    "idtag": "104%%%Gebäude___Sektor",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Gebäude___Sektor"
+  },
+  {
+    "idtag": "104%%%Gebäude___Sektor",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Gebäude___Sektor"
+  },
+  {
+    "idtag": "105%%%Mobilitat___Sektor",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Mobilitat___Sektor"
+  },
+  {
+    "idtag": "105%%%Mobilitat___Sektor",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Mobilitat___Sektor"
+  },
+  {
+    "idtag": "105%%%Mobilitat___Sektor",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Mobilitat___Sektor"
+  },
+  {
+    "idtag": "105%%%Mobilitat___Sektor",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Mobilitat___Sektor"
+  },
+  {
+    "idtag": "106%%%Industrie und Konsum___Sektor",
+    "ordre": null,
+    "langue": "de",
+    "tag": "Industrie und Konsum___Sektor"
+  },
+  {
+    "idtag": "106%%%Industrie und Konsum___Sektor",
+    "ordre": null,
+    "langue": "en",
+    "tag": "Industrie und Konsum___Sektor"
+  },
+  {
+    "idtag": "106%%%Industrie und Konsum___Sektor",
+    "ordre": null,
+    "langue": "fr",
+    "tag": "Industrie und Konsum___Sektor"
+  },
+  {
+    "idtag": "106%%%Industrie und Konsum___Sektor",
+    "ordre": null,
+    "langue": "it",
+    "tag": "Industrie und Konsum___Sektor"
+  }
+]
