@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Exporte les tables Baserow vers des fichiers JSON.
+Exporte les tables Baserow vers des fichiers JSON et TXT.
 
 Organisation attendue :
 plattform/
-├── 03_db_public/       <- fichiers JSON générés ici
+├── 03_db_public/       <- fichiers JSON et TXT générés ici
 └── 05_db_export/
     └── export_baserow.py
 
@@ -19,6 +19,13 @@ import sys
 from pathlib import Path
 
 import requests
+
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parent / ".env")
+except ImportError:
+    pass
 
 
 # ---------------------------------------------------------------------
@@ -54,10 +61,8 @@ def baserow_value(value):
         return None
 
     if isinstance(value, dict):
-        # Les champs Baserow de type sélection contiennent souvent {"value": ...}.
         if "value" in value:
             return baserow_value(value["value"])
-        # Pour les autres objets, conserver une représentation lisible.
         return ", ".join(
             str(baserow_value(v)) for v in value.values() if v is not None
         )
@@ -110,13 +115,11 @@ def get_baserow_table(table_id, token):
         page_rows = payload.get("results", [])
         rows.extend(flatten_row(row) for row in page_rows)
 
-        # Baserow fournit normalement next = null à la dernière page.
         if not payload.get("next"):
             break
 
         params["page"] += 1
 
-    # Comme dans le code R : retirer les colonnes techniques order et id.
     for row in rows:
         row.pop("order", None)
         row.pop("id", None)
@@ -151,7 +154,6 @@ def add_translations(table_name, rows, translation_rows):
         key = row.get(join_key)
         matches = translations_by_key.get(str(key), []) if key is not None else []
 
-        # Une jointure gauche conserve aussi les lignes sans traduction.
         if not matches:
             matches = [None]
 
@@ -168,14 +170,8 @@ def add_translations(table_name, rows, translation_rows):
 
             translated_rows.append(item)
 
-    # pivot_wider : regrouper les traductions d'une même ligne.
-    # Plusieurs traductions pour une même langue suivent la logique de
-    # pivot_wider de R et sont normalement à éviter dans Baserow.
     grouped = {}
     for row in translated_rows:
-        # Identifiant technique interne pour regrouper les traductions.
-        # On utilise l'ordre de la ligne source plutôt que les valeurs,
-        # afin de ne pas fusionner deux lignes identiques.
         source_index = rows.index(next(
             source for source in rows
             if source.get(join_key) == row.get(join_key)
@@ -184,7 +180,6 @@ def add_translations(table_name, rows, translation_rows):
 
     wide_rows = list(grouped.values())
 
-    # Fallback vers l'allemand pour en, it et fr.
     for row in wide_rows:
         german = row.get(f"{table_name}___de")
         for language in LANGUES:
@@ -192,7 +187,6 @@ def add_translations(table_name, rows, translation_rows):
             if row.get(col) in (None, "") and german not in (None, ""):
                 row[col] = german
 
-    # Colonnes qui correspondent au pivot_longer R.
     translation_columns = sorted(
         {
             key
@@ -229,29 +223,43 @@ def add_translations(table_name, rows, translation_rows):
 # ---------------------------------------------------------------------
 
 def clean_special_tables(tables):
-    # Traitement de la table lien.
+    """Normalise les identifiants et éclate les liens multi-parents."""
+
     cleaned_lien = []
     for row in tables["lien"]:
         item = dict(row)
 
-        for column in ("elementparent", "idlien"):
-            value = item.get(column)
-            if isinstance(value, str):
-                item[column] = value.replace("LLL", "")
+        # Identifiant propre (LLL retiré).
+        idlien_value = item.get("idlien")
+        if isinstance(idlien_value, str):
+            item["idlien"] = idlien_value.replace("LLL", "")
 
-        # Équivalent pratique de separate_longer_delim pour elementparent.
+        # Découpage AVANT de retirer les LLL : c'est le préfixe LLL
+        # qui marque la frontière entre deux parents, ce qui préserve
+        # les virgules à l'intérieur des titres.
         parents = item.get("elementparent")
-        if isinstance(parents, str) and ", LLL" in parents:
-            for parent in parents.split(", LLL"):
-                new_item = dict(item)
-                new_item["elementparent"] = parent
-                cleaned_lien.append(new_item)
+        if isinstance(parents, str):
+            parts = re.split(r",\s*(?=LLL)", parents)
+
+            parent_list = [
+                part.strip().strip('"').strip("'").replace("LLL", "")
+                for part in parts
+                if part.strip().strip('"').strip("'")
+            ]
+
+            if not parent_list:
+                item["elementparent"] = None
+                cleaned_lien.append(item)
+            else:
+                for parent in parent_list:
+                    new_item = dict(item)
+                    new_item["elementparent"] = parent
+                    cleaned_lien.append(new_item)
         else:
             cleaned_lien.append(item)
 
     tables["lien"] = cleaned_lien
 
-    # Traitement de la table documentation.
     cleaned_docs = []
     for row in tables["documentation"]:
         item = dict(row)
@@ -274,8 +282,37 @@ def clean_special_tables(tables):
 
 
 # ---------------------------------------------------------------------
-# EXPORT JSON
+# EXPORT JSON + TXT
 # ---------------------------------------------------------------------
+
+def write_table(name, rows):
+    """Écrit la table en JSON (complet) et en TXT (10 premières lignes pour inspection)."""
+
+    # JSON : données complètes pour l'application
+    content_full = json.dumps(
+        rows,
+        ensure_ascii=False,
+        indent=2,
+        allow_nan=False,
+        default=str,
+    )
+    output_json = OUTPUT_DIR / f"{name}.json"
+    output_json.open("w", encoding="utf-8").write(content_full)
+
+    # TXT : échantillon réduit pour inspection
+    sample = rows[:10]
+    content_sample = json.dumps(
+        sample,
+        ensure_ascii=False,
+        indent=2,
+        allow_nan=False,
+        default=str,
+    )
+    output_txt = OUTPUT_DIR / f"{name}.txt"
+    output_txt.open("w", encoding="utf-8").write(content_sample)
+
+    print(f"  - {name}.json : {len(rows)} lignes | {name}.txt : {len(sample)} lignes")
+
 
 def main():
     token = os.environ.get("BASEROW_TOKEN")
@@ -303,20 +340,9 @@ def main():
     print("Application des ajustements...")
     tables = clean_special_tables(tables)
 
-    print(f"Écriture des fichiers JSON dans : {OUTPUT_DIR}")
+    print(f"Écriture des fichiers dans : {OUTPUT_DIR}")
     for name, rows in tables.items():
-        output_file = OUTPUT_DIR / f"{name}.json"
-        with output_file.open("w", encoding="utf-8") as file:
-            json.dump(
-                rows,
-                file,
-                ensure_ascii=False,
-                indent=2,
-                allow_nan=False,
-                default=str,
-            )
-        print(f"  - {output_file.name} : {len(rows)} lignes")
-
+        write_table(name, rows)
 
     print("Export terminé.")
 

@@ -1,0 +1,62 @@
+[
+  {
+    "idtag": "1%%%Organisme___Ebene",
+    "ordre": "1",
+    "langue": "de",
+    "tag": "Organisme___Ebene"
+  },
+  {
+    "idtag": "1%%%Organisme___Ebene",
+    "ordre": "1",
+    "langue": "en",
+    "tag": "Organisme___Ebene"
+  },
+  {
+    "idtag": "1%%%Organisme___Ebene",
+    "ordre": "1",
+    "langue": "fr",
+    "tag": "Organisme\\_\\_\\_Niveau"
+  },
+  {
+    "idtag": "1%%%Organisme___Ebene",
+    "ordre": "1",
+    "langue": "it",
+    "tag": "Ciao"
+  },
+  {
+    "idtag": "2%%%Projekt___Ebene",
+    "ordre": "2",
+    "langue": "de",
+    "tag": "Projekt___Ebene"
+  },
+  {
+    "idtag": "2%%%Projekt___Ebene",
+    "ordre": "2",
+    "langue": "en",
+    "tag": "Projekt___Ebene"
+  },
+  {
+    "idtag": "2%%%Projekt___Ebene",
+    "ordre": "2",
+    "langue": "fr",
+    "tag": "Projet\\_\\_\\_Niveau"
+  },
+  {
+    "idtag": "2%%%Projekt___Ebene",
+    "ordre": "2",
+    "langue": "it",
+    "tag": "Projekt___Ebene"
+  },
+  {
+    "idtag": "3%%%Module___Ebene",
+    "ordre": "3",
+    "langue": "de",
+    "tag": "Module___Ebene"
+  },
+  {
+    "idtag": "3%%%Module___Ebene",
+    "ordre": "3",
+    "langue": "en",
+    "tag": "Module___Ebene"
+  }
+]

@@ -1,7 +1,7 @@
 [
   {
     "idtrad": "2",
-    "trad": "Agir ensemble pour faire de la sobriété une réalité.",
+    "trad": "# Agir ensemble pour faire de la sobriété une réalité.",
     "idtag": null,
     "iddocumentation": "2%%%40%%%Beschreibung___Dokumentation",
     "langue": "fr",
@@ -235,7 +235,7 @@
     "idtag": null,
     "iddocumentation": null,
     "langue": "fr",
-    "idlien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "idlien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "idfichier": null,
     "data": null
   },
@@ -245,7 +245,7 @@
     "idtag": null,
     "iddocumentation": null,
     "langue": "it",
-    "idlien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "idlien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "idfichier": null,
     "data": null
   },
@@ -435,7 +435,7 @@
     "idtag": null,
     "iddocumentation": null,
     "langue": "fr",
-    "idlien": "LLL24%%%4%%%Aktivität___Ebene%%%Mobilisierung",
+    "idlien": "LLL24%%%3%%%Module___Ebene%%%Mobilisierung",
     "idfichier": null,
     "data": null
   },

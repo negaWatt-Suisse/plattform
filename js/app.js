@@ -15,16 +15,19 @@ const DEFAULT_ORGANIZATION =
 
 const LANGUAGES = ["de", "fr", "it", "en"];
 
+// Familles autorisées dans l'URL.
+const ROUTE_FAMILIES = ["Akteur", "Projekttype", "Sektor"];
+
 const state = {
-    language: params.get("language") || "de",
-    privacy: params.get("privacy") || "private",
-    organization: params.get("organization") || "netzwerk",
+    language: "de",
+    privacy: "private",
+    organization: DEFAULT_ORGANIZATION,
     route: {
         family: "Organisme",
-        token: DEFAULT_ORGANIZATION,
+        token: "",
         slug: ""
     },
-    projectId: params.get("project") || null,
+    projectId: null,
     tables: {}
 };
 
@@ -382,16 +385,125 @@ function renderControls() {
 
 }
 
+function renderOrganizationFilter() {
+
+    const container = document.getElementById("organization-filter");
+
+    if (!container) {
+        return;
+    }
+
+    const organizations = getOrganizations();
+
+    const activeToken = getOrganizationToken();
+
+    container.innerHTML = `
+
+        <div class="control-group organization-control">
+
+            <button type="button" class="organization-toggle">
+                ${escapeHTML(
+                    organizations.find(org => org.token === activeToken)?.name
+                    || "Organisme"
+                )}
+                ▾
+            </button>
+
+            <div class="organization-menu">
+
+                ${organizations.map(org => `
+
+                    <button type="button"
+                            data-organization="${escapeHTML(org.token)}"
+                            class="${org.token === activeToken ? "active" : ""}">
+
+                        ${escapeHTML(org.name)}
+
+                    </button>
+
+                `).join("")}
+
+            </div>
+
+        </div>
+
+    `;
+
+}
+
 
 /* =========================================================
    8. ORGANISATION ET LOGO
    ========================================================= */
 
+function getOrganismLevelId() {
+
+    // Trouve l'idtag du niveau « Organisme » dans la table tag.
+    const tagRows = getTable("tag").filter(row =>
+        value(row, "tag").replace(/\\_/g, "_")
+            .includes("Organisme___Ebene")
+    );
+
+    return tagRows.length
+        ? value(tagRows[0], "idtag")
+        : "Organisme___Ebene";
+
+}
+
+
+function getOrganizations() {
+
+    const levelId = getOrganismLevelId();
+
+    const rows = visibleLinks().filter(row =>
+        value(row, "ebene").includes(levelId) &&
+        value(row, "langue") === currentLanguage()
+    );
+
+    const seen = new Set();
+
+    return rows
+        .map(row => {
+
+            const token = value(row, "idlien");
+
+            const name = String(token).split("%%%").pop()
+                || value(row, "lien")
+                || token;
+
+            return { token, name };
+
+        })
+        .filter(org => {
+
+            if (seen.has(org.token)) {
+                return false;
+            }
+
+            seen.add(org.token);
+
+            return true;
+
+        });
+
+}
+
+
 function getOrganizationToken() {
 
-    return state.organization === "negawatt-ch"
-        ? "négaWatt-CH"
-        : DEFAULT_ORGANIZATION;
+    const organizations = getOrganizations();
+
+    if (!organizations.length) {
+        return DEFAULT_ORGANIZATION;
+    }
+
+    const found = organizations.find(org =>
+        org.token === state.organization
+    );
+
+    return found
+        ? found.token
+        : organizations[0].token;
 
 }
 
@@ -401,7 +513,7 @@ function renderOrganization() {
     const token = getOrganizationToken();
 
     const rows = getTable("lien").filter(row =>
-        value(row, "idlien").includes(token) &&
+        value(row, "idlien") === token &&
         value(row, "ebene").includes("Organisme")
     );
 
@@ -522,6 +634,22 @@ function getProjects() {
 
     const route = state.route;
 
+    // Filtre par organisme actif : s'applique sur TOUTES les pages.
+    const organizationToken = getOrganizationToken();
+
+    const organizationIds = unique(
+        links
+            .filter(row =>
+                value(row, "elementparent").includes(organizationToken)
+            )
+            .map(row => value(row, "idlien"))
+    );
+
+    projects = projects.filter(row =>
+        organizationIds.includes(value(row, "idlien"))
+    );
+
+
     if (route.family === "Organisme" && route.token) {
 
         const matchingIds = unique(
@@ -589,31 +717,154 @@ function getProjects() {
    11. APERÇU D'UNE ORGANISATION OU D'UN PROJET
    ========================================================= */
 
-function renderEntityOverview(entityId) {
+function parseStructuredDoc(markdown) {
 
-    const docs = visibleDocumentation().filter(row =>
-        value(row, "idlien") === entityId &&
-        value(row, "langue") === currentLanguage()
-    );
+    const lines = String(markdown || "").split("\n");
 
-    const summaryDocs = docs.filter(row => {
+    const doc = {
+        eyebrow: "",
+        title: "",
+        intro: "",
+        cards: []
+    };
 
-        const type = value(row, "type");
-        const menu = value(row, "menu");
+    let currentCard = null;
+    let currentTarget = null;
 
-        return (
-            type.includes("40%%%Beschreibung___Dokumentation") ||
-            !menu ||
-            ["0000", "00000"].includes(menu)
-        ) && value(row, "documentation");
+    lines.forEach(line => {
+
+        const trimmed = line.trim();
+
+        if (!trimmed) {
+            return;
+        }
+
+        if (trimmed.startsWith("### ")) {
+
+            currentCard = {
+                title: trimmed.slice(4),
+                text: ""
+            };
+
+            doc.cards.push(currentCard);
+            currentTarget = "card";
+
+        } else if (trimmed.startsWith("## ")) {
+
+            doc.title = trimmed.slice(3);
+            currentTarget = "title";
+
+        } else if (trimmed.startsWith("# ")) {
+
+            doc.eyebrow = trimmed.slice(2);
+            currentTarget = "eyebrow";
+
+        } else {
+
+            if (currentTarget === "card" && currentCard) {
+                currentCard.text += (currentCard.text ? " " : "") + trimmed;
+            } else {
+                // Paragraphe d'intro : après le H1 ou le H2.
+                doc.intro += (doc.intro ? " " : "") + trimmed;
+            }
+
+        }
 
     });
 
-    const uniqueDocs = [];
+    return doc;
+
+}
+
+
+function renderStructuredOverview(markdown) {
+
+    const doc = parseStructuredDoc(markdown);
+
+    return `
+        <section class="entity-overview">
+
+            ${doc.eyebrow
+                ? `<p class="overview-eyebrow">
+                       ${escapeHTML(doc.eyebrow)}
+                   </p>`
+                : ""
+            }
+
+            <div class="overview-hero">
+
+                <h1 class="overview-title">
+                    ${escapeHTML(doc.title)}
+                </h1>
+
+                <p class="overview-intro">
+                    ${escapeHTML(doc.intro)}
+                </p>
+
+            </div>
+
+            <div class="overview-cards">
+
+                    ${doc.cards.map(card => `
+
+                        <div class="overview-card">
+
+                            <h3>${escapeHTML(card.title)}</h3>
+
+                            <p>${escapeHTML(card.text)}</p>
+
+                        </div>
+
+                    `).join("")}
+
+                </div>
+
+        </section>
+    `;
+
+}
+
+function getAxesLabel() {
+
+    const labels = {
+        de: "Aktion",
+        fr: "Action",
+        it: "Azione",
+        en: "Action"
+    };
+
+    return labels[currentLanguage()] || labels.de;
+
+}
+
+
+function renderEntityOverview(entityId) {
+
+    const lang = currentLanguage();
+
+    // 1. Documentations SANS menu : rendu structuré (hero + cartes).
+    const docs = visibleDocumentation().filter(row =>
+        value(row, "idlien") === entityId &&
+        value(row, "langue") === lang &&
+        !value(row, "menu") &&
+        value(row, "documentation")
+    );
+
+    // 2. Documentations AVEC menu (type Beschreibung) :
+    //    affichées côte à côte sous forme de cartes-liens.
+    const menuDocs = visibleDocumentation().filter(row =>
+        value(row, "idlien") === entityId &&
+        value(row, "langue") === lang &&
+        value(row, "menu") &&
+        value(row, "type").includes("40%%%Beschreibung___Dokumentation") &&
+        value(row, "documentation")
+    );
+
+    const uniqueMenuDocs = [];
 
     const seen = new Set();
 
-    summaryDocs.forEach(row => {
+    menuDocs.forEach(row => {
 
         const key = [
             value(row, "menu"),
@@ -624,29 +875,62 @@ function renderEntityOverview(entityId) {
 
         if (!seen.has(key)) {
             seen.add(key);
-            uniqueDocs.push(row);
+            uniqueMenuDocs.push(row);
         }
 
     });
 
-    if (!uniqueDocs.length) {
-        return "";
-    }
-
     return `
-        <section class="entity-overview">
+        ${docs.map(row =>
+            renderStructuredOverview(value(row, "documentation"))
+        ).join("")}
 
-            ${uniqueDocs.map(row => `
+        ${uniqueMenuDocs.length
+            ? `
+                <h2 class="overview-axes-title">
+                    ${escapeHTML(getAxesLabel())}
+                </h2>
 
-                <div class="entity-overview-doc markdown-content">
+                <div class="overview-cards overview-cards-menu">
 
-                    ${renderMarkdown(value(row, "documentation"))}
+                    ${uniqueMenuDocs.map(row => {
+
+                        const doc =
+                            parseStructuredDoc(value(row, "documentation"));
+
+                        const text = doc.intro || doc.cards
+                            .map(card => card.text)
+                            .join(" ");
+
+                        const menu = value(row, "menu");
+
+                        const parts = menu.split("___");
+
+                        const tag = parts[0];
+                        const family = parts[1];
+
+                        return `
+
+                            <a href="#"
+                               class="overview-card overview-card-link"
+                               data-route-family="${escapeHTML(family)}"
+                               data-route-token="${escapeHTML(menu)}"
+                               data-route-slug="${slugify(tag)}">
+
+                                <h3>${escapeHTML(doc.eyebrow || doc.title)}</h3>
+
+                                <p>${escapeHTML(text)}</p>
+
+                            </a>
+
+                        `;
+
+                    }).join("")}
 
                 </div>
-
-            `).join("")}
-
-        </section>
+            `
+            : ""
+        }
     `;
 
 }
@@ -742,77 +1026,160 @@ function renderProjectCard(project) {
     return `
         <section class="project-card">
 
-            <h2>
-                ${escapeHTML(
-                    formatLink(title, id, !isPublic()).toUpperCase()
-                )}
-            </h2>
+            <div class="project-header">
 
-            ${!isPublic()
-                ? `<p class="level-label">
-                       ${escapeHTML(formatLevel(value(project, "ebene")))}
-                   </p>`
-                : ""
-            }
+                <button type="button"
+                        class="project-toggle"
+                        aria-expanded="false"
+                        aria-label="Projekt öffnen">
+                    +
+                </button>
 
-            <hr>
-
-            <button type="button"
-                    class="btn btn-more"
-                    data-project-id="${escapeHTML(id)}">
-
-                En savoir plus
-
-            </button>
-
-            ${parentOrganizations.length
-                ? `<p><strong>Organisme:</strong>
-                       ${escapeHTML(parentOrganizations.join(", "))}
-                   </p>`
-                : ""
-            }
-
-            ${tags.length
-                ? `<p><strong>Tag:</strong>
-                       ${escapeHTML(tags.join(", "))}
-                   </p>`
-                : ""
-            }
-
-            ${uniqueDocs.map(doc => `
-
-                <div class="project-documentation">
-
-                    <h3>
-                        ${escapeHTML(
-                            formatDocumentationType(value(doc, "type"))
-                        )}
-                    </h3>
-
-                    ${value(doc, "date")
-                        ? `<p>${escapeHTML(value(doc, "date"))}</p>`
-                        : ""
-                    }
-
-                    ${renderExpandableDocumentation(
-                        value(doc, "documentation")
+                <h2>
+                    ${escapeHTML(
+                        formatLink(title, id, !isPublic()).toUpperCase()
                     )}
+                </h2>
 
-                </div>
+            </div>
 
-            `).join("")}
+            <div class="project-body">
 
-            <hr>
+                ${!isPublic()
+                    ? `<p class="level-label">
+                           ${escapeHTML(formatLevel(value(project, "ebene")))}
+                       </p>`
+                    : ""
+                }
+
+                <button type="button"
+                        class="btn btn-more"
+                        data-project-id="${escapeHTML(id)}">
+
+                    En savoir plus
+
+                </button>
+
+                ${parentOrganizations.length
+                    ? `<p><strong>Organisme:</strong>
+                           ${escapeHTML(parentOrganizations.join(", "))}
+                       </p>`
+                    : ""
+                }
+
+                ${tags.length
+                    ? `<p><strong>Tag:</strong>
+                           ${escapeHTML(tags.join(", "))}
+                       </p>`
+                    : ""
+                }
+
+                ${uniqueDocs.map(doc => `
+
+                    <div class="project-documentation">
+
+                        <h3>
+                            ${escapeHTML(
+                                formatDocumentationType(value(doc, "type"))
+                            )}
+                        </h3>
+
+                        ${value(doc, "date")
+                            ? `<p>${escapeHTML(value(doc, "date"))}</p>`
+                            : ""
+                        }
+
+                        <div class="markdown-content">
+                            ${renderMarkdown(value(doc, "documentation"))}
+                        </div>
+
+                    </div>
+
+                `).join("")}
+
+            </div>
 
         </section>
     `;
-
 }
 
 
 /* =========================================================
    13. DÉTAIL D'UN PROJET ET ARBORESCENCE
    ========================================================= */
+
+function getParentAncestors(parentId) {
+
+    // Remonte d'un parent vers le haut, sans inclure le niveau organisme.
+    const chain = [];
+
+    let currentId = parentId;
+
+    const guard = new Set();
+
+    while (currentId && !guard.has(currentId)) {
+
+        guard.add(currentId);
+
+        const row = visibleLinks().find(link =>
+            value(link, "idlien") === currentId &&
+            value(link, "langue") === currentLanguage()
+        );
+
+        if (!row) {
+            break;
+        }
+
+        // Ne jamais afficher le lien de l'organisme lui-même.
+        if (value(row, "ebene").includes("Organisme")) {
+            break;
+        }
+
+        chain.unshift(
+            formatLink(value(row, "lien"), currentId, !isPublic())
+        );
+
+        currentId = value(row, "elementparent");
+
+    }
+
+    return chain;
+
+}
+
+
+function renderOtherParents(childId, currentParentId) {
+
+    // Toutes les occurrences de ce lien sous d'autres parents.
+    const otherParents = unique(
+        visibleLinks()
+            .filter(row =>
+                value(row, "idlien") === childId &&
+                value(row, "langue") === currentLanguage() &&
+                value(row, "elementparent") &&
+                value(row, "elementparent") !== currentParentId
+            )
+            .map(row => value(row, "elementparent"))
+    );
+
+    if (!otherParents.length) {
+        return "";
+    }
+
+    // Une ligne par autre parent : parent --> grand-parent --> ...
+    const paths = otherParents.map(parent =>
+        getParentAncestors(parent).reverse().join(" --> ")
+    );
+
+    return `
+        <p class="sub-level-parents">
+            <strong>Autres projets:</strong><br>
+            ${paths.map(path => escapeHTML(path)).join("<br>")}
+        </p>
+    `;
+
+}
+
 
 function renderLinkTree(parentId, level = 1, path = []) {
 
@@ -876,62 +1243,145 @@ function renderLinkTree(parentId, level = 1, path = []) {
         });
 
 
-        const headingLevel = Math.min(level, 6);
-
-        const heading = `h${headingLevel}`;
-
         const descendants = path.includes(id)
             ? ""
             : renderLinkTree(id, level + 1, [...path, id]);
 
 
+        // Une sous-boîte : titrée, fermée par défaut, avec son « + ».
         return `
-            <div class="hierarchy-level tree-level-${headingLevel}">
+            <section class="project-card sub-level sub-level-${level}">
 
-                <${heading}>
-                    ${escapeHTML(
-                        formatLink(value(child, "lien"), id, !isPublic())
-                    )}
-                </${heading}>
+                <div class="project-header">
 
-                ${!isPublic()
-                    ? `<p class="level-label">
-                           ${escapeHTML(formatLevel(value(child, "ebene")))}
-                       </p>`
-                    : ""
-                }
+                    <button type="button"
+                            class="project-toggle"
+                            aria-expanded="false"
+                            aria-label="Abschnitt öffnen">
+                        +
+                    </button>
 
-                ${uniqueDocs.map(doc => `
-
-                    <div class="documentation-card">
-
-                        <h4>
-                            ${escapeHTML(
-                                formatDocumentationType(value(doc, "type"))
-                            )}
-                        </h4>
-
-                        ${value(doc, "date")
-                            ? `<p class="documentation-date">
-                                   Date: ${escapeHTML(value(doc, "date"))}
-                               </p>`
-                            : ""
-                        }
-
-                        ${renderExpandableDocumentation(
-                            value(doc, "documentation")
+                    <h3>
+                        ${escapeHTML(
+                            formatLink(value(child, "lien"), id, !isPublic())
                         )}
+                    </h3>
 
-                    </div>
+                </div>
 
-                `).join("")}
+                ${renderOtherParents(id, parentId)}
 
-                ${descendants}
+                <div class="project-body">
 
-            </div>
+                    ${!isPublic()
+                        ? `<p class="level-label">
+                               ${escapeHTML(formatLevel(value(child, "ebene")))}
+                           </p>`
+                        : ""
+                    }
+
+                    ${uniqueDocs.map(doc => `
+
+                        <div class="documentation-card">
+
+                            <h4>
+                                ${escapeHTML(
+                                    formatDocumentationType(value(doc, "type"))
+                                )}
+                            </h4>
+
+                            ${value(doc, "date")
+                                ? `<p class="documentation-date">
+                                       Date: ${escapeHTML(value(doc, "date"))}
+                                   </p>`
+                                : ""
+                            }
+
+                            <div class="markdown-content">
+                                ${renderMarkdown(value(doc, "documentation"))}
+                            </div>
+
+                        </div>
+
+                    `).join("")}
+
+                    ${descendants}
+
+                </div>
+
+            </section>
         `;
 
     }).join("");
+
+}
+
+function renderPlainOverview(entityId) {
+
+    const lang = currentLanguage();
+
+    const docs = visibleDocumentation().filter(row =>
+        value(row, "idlien") === entityId &&
+        value(row, "langue") === lang &&
+        value(row, "documentation")
+    );
+
+    const uniqueDocs = [];
+
+    const seen = new Set();
+
+    docs.forEach(row => {
+
+        const key = [
+            value(row, "menu"),
+            value(row, "type"),
+            value(row, "date"),
+            value(row, "documentation")
+        ].join("|");
+
+        if (!seen.has(key)) {
+            seen.add(key);
+            uniqueDocs.push(row);
+        }
+
+    });
+
+    if (!uniqueDocs.length) {
+        return "";
+    }
+
+    return `
+        <section class="entity-overview">
+
+            ${uniqueDocs.map(row => `
+
+                <div class="project-documentation">
+
+                    <h5 class="doc-type-label">
+                        ${escapeHTML(
+                            formatDocumentationType(value(row, "type"))
+                        )}
+                    </h5>
+
+                    ${value(row, "date")
+                        ? `<p class="documentation-date">
+                               Date: ${escapeHTML(value(row, "date"))}
+                           </p>`
+                        : ""
+                    }
+
+                    <div class="markdown-content">
+
+                        ${renderMarkdown(value(row, "documentation"))}
+
+                    </div>
+
+                </div>
+
+            `).join("")}
+
+        </section>
+    `;
 
 }
 
@@ -955,7 +1405,7 @@ function renderProjectDetail(projectId) {
     }
 
 
-    const overview = renderEntityOverview(projectId);
+    const overview = renderPlainOverview(projectId);
 
     const tree = renderLinkTree(projectId, 1, [projectId]);
 
@@ -982,6 +1432,16 @@ function renderProjectDetail(projectId) {
                 }
 
             </header>
+
+            <p class="page-heading">
+                <a href="#"
+                   class="home-link"
+                   data-route-family="Organisme"
+                   data-route-token=""
+                   data-route-slug="home">
+                    ← Retour
+                </a>
+            </p>
 
             ${overview}
 
@@ -1013,17 +1473,6 @@ function renderContent() {
 
     const route = state.route;
 
-    let title = "Projekte";
-
-    if (route.family) {
-
-        title = route.token
-            ? `${route.family} · ${route.token}`
-            : route.family;
-
-    }
-
-
     let overview = "";
 
     if (route.family === "Organisme") {
@@ -1031,7 +1480,7 @@ function renderContent() {
         const token = getOrganizationToken();
 
         const organization = getTable("lien").find(row =>
-            value(row, "idlien").includes(token) &&
+            value(row, "idlien") === token &&
             value(row, "ebene").includes("Organisme")
         );
 
@@ -1047,7 +1496,18 @@ function renderContent() {
     const projects = getProjects();
 
     const heading = route.family !== "Organisme"
-        ? `<h2 class="page-heading">${escapeHTML(title)}</h2>`
+        ? `<p class="page-heading">
+               <a href="#"
+                  class="home-link"
+                  data-route-family="Organisme"
+                  data-route-token=""
+                  data-route-slug="home">home</a>
+               &gt; ${escapeHTML(
+                   route.token
+                       ? `${route.family} - ${route.token.split("___")[0]}`
+                       : route.family
+               )}
+           </p>`
         : "";
 
 
@@ -1075,22 +1535,86 @@ function renderContent() {
 
 
 /* =========================================================
-   15. URL ET HISTORIQUE DE NAVIGATION
+   15. URL EN CHEMINS : /{organisation}/{langue}/{filtre}
    ========================================================= */
+
+function parseURLPath() {
+
+    const path = window.location.pathname
+        .replace(/^\/+|\/+$/g, "");
+
+    if (!path) {
+        return; // Valeurs par défaut : organisme, allemand.
+    }
+
+    const segments = path.split("/");
+
+    // 1er segment : organisation (slug).
+    if (segments[0]) {
+        state.organization = segments[0];
+    }
+
+    // 2e segment : langue.
+    if (segments[1] && LANGUAGES.includes(segments[1])) {
+        state.language = segments[1];
+    }
+
+    // 3e segment : famille (akteur, projekttype, sektor).
+    if (segments[2]) {
+
+        const family = ROUTE_FAMILIES.find(f =>
+            slugify(f) === slugify(segments[2])
+        );
+
+        if (family) {
+
+            state.route = {
+                family: family,
+                token: "",
+                slug: slugify(family)
+            };
+
+            // 4e segment : filtre sélectionné (slug du tag).
+            if (segments[3]) {
+                state.route.slug = segments[3];
+            }
+
+        }
+
+    }
+
+}
+
+
+function buildURLPath() {
+
+    const segments = [
+        slugify(state.organization),
+        state.language
+    ];
+
+    // Page d'accueil (Organisme) : pas de segment filtre.
+    if (state.route.family !== "Organisme" && state.route.family) {
+
+        segments.push(slugify(state.route.family));
+
+        if (state.route.slug) {
+            segments.push(state.route.slug);
+        }
+
+    }
+
+    return "/" + segments.join("/") + "/";
+
+}
+
 
 function updateURL() {
 
-    const url = new URL(window.location.href);
-
-    url.searchParams.set("site", site);
-    url.searchParams.set("language", state.language);
-    url.searchParams.set("privacy", state.privacy);
-    url.searchParams.set("organization", state.organization);
+    const url = new URL(buildURLPath(), window.location.origin);
 
     if (state.projectId) {
         url.searchParams.set("project", state.projectId);
-    } else {
-        url.searchParams.delete("project");
     }
 
     history.pushState(
@@ -1155,6 +1679,24 @@ document.addEventListener("click", event => {
         return;
     }
 
+    const projectHeader = event.target.closest(".project-header");
+
+    if (projectHeader) {
+
+        const card = projectHeader.closest(".project-card");
+
+        card.classList.toggle("open");
+
+        const toggle = projectHeader.querySelector(".project-toggle");
+
+        toggle.setAttribute(
+            "aria-expanded",
+            String(card.classList.contains("open"))
+        );
+
+        return;
+    }
+
 
     const organizationButton = event.target.closest("[data-organization]");
 
@@ -1162,17 +1704,25 @@ document.addEventListener("click", event => {
 
         state.organization = organizationButton.dataset.organization;
 
-        state.route = {
-            family: "Organisme",
-            token: getOrganizationToken(),
-            slug: state.organization
-        };
+        // Conserver la page courante, mais re-ancre le token si on
+        // était sur la vue « Organisme ».
+        if (state.route.family === "Organisme") {
+            state.route.token = getOrganizationToken();
+        }
 
         state.projectId = null;
 
         updateURL();
         renderAll();
 
+        return;
+    }
+
+
+    const categoryLink = event.target.closest(".nav-category");
+
+    if (categoryLink) {
+        event.preventDefault();
         return;
     }
 
@@ -1192,49 +1742,17 @@ document.addEventListener("click", event => {
         return;
     }
 
-
     const projectButton = event.target.closest("[data-project-id]");
 
     if (projectButton) {
 
-        const id = projectButton.dataset.projectId;
+        state.projectId = projectButton.dataset.projectId;
 
-        // Le détail du projet s'ouvre dans un nouvel onglet.
-        const url = new URL(window.location.href);
+        updateURL();
 
-        url.searchParams.set("project", id);
-        url.searchParams.set("privacy", state.privacy);
-        url.searchParams.set("language", state.language);
-        url.searchParams.set("organization", state.organization);
-
-        window.open(url.toString(), "_blank");
+        renderAll();
 
         return;
-    }
-
-
-    const expandButton = event.target.closest(".expand-toggle");
-
-    if (expandButton) {
-
-        event.preventDefault();
-
-        const container = expandButton.previousElementSibling;
-
-        const expanded =
-            expandButton.getAttribute("aria-expanded") === "true";
-
-        expandButton.setAttribute(
-            "aria-expanded",
-            String(!expanded)
-        );
-
-        expandButton.textContent = expanded
-            ? expandButton.dataset.expandLabel
-            : expandButton.dataset.collapseLabel;
-
-        container.classList.toggle("expanded", !expanded);
-
     }
 
 });
@@ -1252,12 +1770,17 @@ window.addEventListener("popstate", event => {
 
     } else {
 
-        const url = new URL(window.location.href);
+        state.language = "de";
+        state.privacy = "private";
+        state.organization = DEFAULT_ORGANIZATION;
+        state.projectId = null;
+        state.route = {
+            family: "Organisme",
+            token: "",
+            slug: ""
+        };
 
-        state.language = url.searchParams.get("language") || "de";
-        state.privacy = url.searchParams.get("privacy") || "private";
-        state.organization = url.searchParams.get("organization") || "netzwerk";
-        state.projectId = url.searchParams.get("project") || null;
+        parseURLPath();
 
     }
 
@@ -1273,6 +1796,7 @@ window.addEventListener("popstate", event => {
 function renderAll() {
 
     renderControls();
+    renderOrganizationFilter();
     renderNavigation();
     renderOrganization();
     renderContent();
@@ -1296,6 +1820,16 @@ async function init() {
 
         await loadTables();
 
+        // Lecture de l'URL : /{organisation}/{langue}/{famille}/{filtre}
+        parseURLPath();
+
+        // Projet ouvert via ?project=... dans l'URL.
+        const projectParam = params.get("project");
+
+        if (projectParam) {
+            state.projectId = projectParam;
+        }
+
         // Contrôle des langues et de la confidentialité.
         if (!LANGUAGES.includes(state.language)) {
             state.language = "de";
@@ -1305,29 +1839,49 @@ async function init() {
             state.language = "de";
         }
 
-        // Initialisation de l'organisation.
-        if (!["netzwerk", "negawatt-ch"].includes(state.organization)) {
-            state.organization = "netzwerk";
+        // Initialisation de l'organisation depuis la table lien.
+        // Correspondance sur le slug de l'URL.
+        const organizations = getOrganizations();
+
+        const matched = organizations.find(org =>
+            slugify(org.token) === slugify(state.organization) ||
+            org.token === state.organization
+        );
+
+        state.organization = matched
+            ? matched.token
+            : organizations[0]
+                ? organizations[0].token
+                : DEFAULT_ORGANIZATION;
+
+        // Résolution du filtre depuis l'URL :
+        // slug (verwaltung-gemeinde) -> token de menu.
+        if (
+            ROUTE_FAMILIES.includes(state.route.family) &&
+            state.route.slug
+        ) {
+
+            const entry = getMenuEntries().find(e =>
+                slugify(e.tag) === state.route.slug &&
+                e.family === state.route.family
+            );
+
+            if (entry) {
+                state.route.token = entry.token;
+            } else {
+                // Filtre inconnu : retour à la famille sans filtre.
+                state.route.slug = "";
+            }
+
         }
 
-        // Si un projet est demandé directement par URL.
-        if (state.projectId) {
-
-            state.route = {
-                family: "Organisme",
-                token: getOrganizationToken(),
-                slug: state.organization
-            };
-
-        } else {
-
-            state.route = {
-                family: "Organisme",
-                token: getOrganizationToken(),
-                slug: state.organization
-            };
-
-        }
+        state.route = {
+            family: state.route.family,
+            token: state.route.family === "Organisme"
+                ? getOrganizationToken()
+                : state.route.token,
+            slug: state.route.slug
+        };
 
         renderAll();
 

@@ -1,24 +1,24 @@
 [
   {
-    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "elementparent": null,
     "ebene": "1%%%Organisme___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
     "langue": "de",
-    "lien": "Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung"
+    "lien": "Netzwerk Suffizenz Schweiz"
   },
   {
-    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "elementparent": null,
     "ebene": "1%%%Organisme___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
     "langue": "en",
-    "lien": "Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung"
+    "lien": "Netzwerk Suffizenz Schweiz"
   },
   {
-    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "elementparent": null,
     "ebene": "1%%%Organisme___Ebene",
     "ordre": null,
@@ -27,7 +27,7 @@
     "lien": "Réseau sobriété"
   },
   {
-    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "elementparent": null,
     "ebene": "1%%%Organisme___Ebene",
     "ordre": null,
@@ -37,7 +37,7 @@
   },
   {
     "idlien": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -46,7 +46,7 @@
   },
   {
     "idlien": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -55,7 +55,7 @@
   },
   {
     "idlien": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -64,7 +64,7 @@
   },
   {
     "idlien": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -73,7 +73,7 @@
   },
   {
     "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -82,7 +82,16 @@
   },
   {
     "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Tournesol"
+  },
+  {
+    "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -91,7 +100,16 @@
   },
   {
     "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Tournesol"
+  },
+  {
+    "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -100,7 +118,25 @@
   },
   {
     "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Tournesol"
+  },
+  {
+    "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Tournesol"
+  },
+  {
+    "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -145,7 +181,7 @@
   },
   {
     "idlien": "16%%%2%%%Projekt___Ebene%%%Suffizienz in Gemeinden.",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -154,7 +190,7 @@
   },
   {
     "idlien": "16%%%2%%%Projekt___Ebene%%%Suffizienz in Gemeinden.",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -163,7 +199,7 @@
   },
   {
     "idlien": "16%%%2%%%Projekt___Ebene%%%Suffizienz in Gemeinden.",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -172,7 +208,7 @@
   },
   {
     "idlien": "16%%%2%%%Projekt___Ebene%%%Suffizienz in Gemeinden.",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -432,36 +468,36 @@
     "lien": "Konsultation"
   },
   {
-    "idlien": "24%%%4%%%Aktivität___Ebene%%%Mobilisierung",
+    "idlien": "24%%%3%%%Module___Ebene%%%Mobilisierung",
     "elementparent": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
-    "ebene": "4%%%Aktivität___Ebene",
+    "ebene": "3%%%Module___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
     "langue": "de",
     "lien": "Mobilisierung"
   },
   {
-    "idlien": "24%%%4%%%Aktivität___Ebene%%%Mobilisierung",
+    "idlien": "24%%%3%%%Module___Ebene%%%Mobilisierung",
     "elementparent": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
-    "ebene": "4%%%Aktivität___Ebene",
+    "ebene": "3%%%Module___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
     "langue": "en",
     "lien": "Mobilisierung"
   },
   {
-    "idlien": "24%%%4%%%Aktivität___Ebene%%%Mobilisierung",
+    "idlien": "24%%%3%%%Module___Ebene%%%Mobilisierung",
     "elementparent": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
-    "ebene": "4%%%Aktivität___Ebene",
+    "ebene": "3%%%Module___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
     "langue": "fr",
     "lien": "Mobilisation"
   },
   {
-    "idlien": "24%%%4%%%Aktivität___Ebene%%%Mobilisierung",
+    "idlien": "24%%%3%%%Module___Ebene%%%Mobilisierung",
     "elementparent": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
-    "ebene": "4%%%Aktivität___Ebene",
+    "ebene": "3%%%Module___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
     "langue": "it",
@@ -937,7 +973,7 @@
   },
   {
     "idlien": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -946,7 +982,7 @@
   },
   {
     "idlien": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -955,7 +991,7 @@
   },
   {
     "idlien": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -964,7 +1000,7 @@
   },
   {
     "idlien": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -973,7 +1009,7 @@
   },
   {
     "idlien": "72%%%3%%%Module___Ebene%%%Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor",
-    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
     "ebene": "3%%%Module___Ebene",
     "ordre": "1",
     "publication": "Öffentlich",
@@ -982,7 +1018,16 @@
   },
   {
     "idlien": "72%%%3%%%Module___Ebene%%%Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor",
-    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor"
+  },
+  {
+    "idlien": "72%%%3%%%Module___Ebene%%%Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor",
+    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
     "ebene": "3%%%Module___Ebene",
     "ordre": "1",
     "publication": "Öffentlich",
@@ -991,7 +1036,16 @@
   },
   {
     "idlien": "72%%%3%%%Module___Ebene%%%Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor",
-    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor"
+  },
+  {
+    "idlien": "72%%%3%%%Module___Ebene%%%Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor",
+    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
     "ebene": "3%%%Module___Ebene",
     "ordre": "1",
     "publication": "Öffentlich",
@@ -1000,7 +1054,25 @@
   },
   {
     "idlien": "72%%%3%%%Module___Ebene%%%Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor",
-    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor"
+  },
+  {
+    "idlien": "72%%%3%%%Module___Ebene%%%Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor",
+    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor"
+  },
+  {
+    "idlien": "72%%%3%%%Module___Ebene%%%Entwicklung von Massnahmenpaketen und Szenarien für den Agrar- und Ernährungssektor",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
     "ebene": "3%%%Module___Ebene",
     "ordre": "1",
     "publication": "Öffentlich",
@@ -1153,7 +1225,7 @@
   },
   {
     "idlien": "77%%%5%%%Schritt___Ebene%%%Zusammenführung bestehender Massnahmenkataloge",
-    "elementparent": "78%%%5%%%Schritt___Ebene%%%Definition von Massnahmenpaketen, 136%%%4%%%Aktivität___Ebene%%%Definition von Massnahmenpaketen",
+    "elementparent": "78%%%5%%%Schritt___Ebene%%%Definition von Massnahmenpaketen",
     "ebene": "5%%%Schritt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -1162,7 +1234,16 @@
   },
   {
     "idlien": "77%%%5%%%Schritt___Ebene%%%Zusammenführung bestehender Massnahmenkataloge",
-    "elementparent": "78%%%5%%%Schritt___Ebene%%%Definition von Massnahmenpaketen, 136%%%4%%%Aktivität___Ebene%%%Definition von Massnahmenpaketen",
+    "elementparent": "136%%%4%%%Aktivität___Ebene%%%Definition von Massnahmenpaketen",
+    "ebene": "5%%%Schritt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Zusammenführung bestehender Massnahmenkataloge"
+  },
+  {
+    "idlien": "77%%%5%%%Schritt___Ebene%%%Zusammenführung bestehender Massnahmenkataloge",
+    "elementparent": "78%%%5%%%Schritt___Ebene%%%Definition von Massnahmenpaketen",
     "ebene": "5%%%Schritt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -1171,7 +1252,16 @@
   },
   {
     "idlien": "77%%%5%%%Schritt___Ebene%%%Zusammenführung bestehender Massnahmenkataloge",
-    "elementparent": "78%%%5%%%Schritt___Ebene%%%Definition von Massnahmenpaketen, 136%%%4%%%Aktivität___Ebene%%%Definition von Massnahmenpaketen",
+    "elementparent": "136%%%4%%%Aktivität___Ebene%%%Definition von Massnahmenpaketen",
+    "ebene": "5%%%Schritt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Zusammenführung bestehender Massnahmenkataloge"
+  },
+  {
+    "idlien": "77%%%5%%%Schritt___Ebene%%%Zusammenführung bestehender Massnahmenkataloge",
+    "elementparent": "78%%%5%%%Schritt___Ebene%%%Definition von Massnahmenpaketen",
     "ebene": "5%%%Schritt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -1180,7 +1270,25 @@
   },
   {
     "idlien": "77%%%5%%%Schritt___Ebene%%%Zusammenführung bestehender Massnahmenkataloge",
-    "elementparent": "78%%%5%%%Schritt___Ebene%%%Definition von Massnahmenpaketen, 136%%%4%%%Aktivität___Ebene%%%Definition von Massnahmenpaketen",
+    "elementparent": "136%%%4%%%Aktivität___Ebene%%%Definition von Massnahmenpaketen",
+    "ebene": "5%%%Schritt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Zusammenführung bestehender Massnahmenkataloge"
+  },
+  {
+    "idlien": "77%%%5%%%Schritt___Ebene%%%Zusammenführung bestehender Massnahmenkataloge",
+    "elementparent": "78%%%5%%%Schritt___Ebene%%%Definition von Massnahmenpaketen",
+    "ebene": "5%%%Schritt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Zusammenführung bestehender Massnahmenkataloge"
+  },
+  {
+    "idlien": "77%%%5%%%Schritt___Ebene%%%Zusammenführung bestehender Massnahmenkataloge",
+    "elementparent": "136%%%4%%%Aktivität___Ebene%%%Definition von Massnahmenpaketen",
     "ebene": "5%%%Schritt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -1981,7 +2089,7 @@
   },
   {
     "idlien": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -1990,7 +2098,7 @@
   },
   {
     "idlien": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -1999,7 +2107,7 @@
   },
   {
     "idlien": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2008,7 +2116,7 @@
   },
   {
     "idlien": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2017,7 +2125,7 @@
   },
   {
     "idlien": "105%%%2%%%Projekt___Ebene%%%Energysaver",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2026,7 +2134,7 @@
   },
   {
     "idlien": "105%%%2%%%Projekt___Ebene%%%Energysaver",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2035,7 +2143,7 @@
   },
   {
     "idlien": "105%%%2%%%Projekt___Ebene%%%Energysaver",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2044,7 +2152,7 @@
   },
   {
     "idlien": "105%%%2%%%Projekt___Ebene%%%Energysaver",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2053,7 +2161,7 @@
   },
   {
     "idlien": "106%%%2%%%Projekt___Ebene%%%Group-it und Inkubator",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Privat",
@@ -2062,7 +2170,7 @@
   },
   {
     "idlien": "106%%%2%%%Projekt___Ebene%%%Group-it und Inkubator",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Privat",
@@ -2071,7 +2179,7 @@
   },
   {
     "idlien": "106%%%2%%%Projekt___Ebene%%%Group-it und Inkubator",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Privat",
@@ -2080,7 +2188,7 @@
   },
   {
     "idlien": "106%%%2%%%Projekt___Ebene%%%Group-it und Inkubator",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Privat",
@@ -2089,7 +2197,7 @@
   },
   {
     "idlien": "107%%%2%%%Projekt___Ebene%%%Ernährung für alles",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2098,7 +2206,7 @@
   },
   {
     "idlien": "107%%%2%%%Projekt___Ebene%%%Ernährung für alles",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2107,7 +2215,7 @@
   },
   {
     "idlien": "107%%%2%%%Projekt___Ebene%%%Ernährung für alles",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2116,7 +2224,7 @@
   },
   {
     "idlien": "107%%%2%%%Projekt___Ebene%%%Ernährung für alles",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2125,7 +2233,7 @@
   },
   {
     "idlien": "108%%%2%%%Projekt___Ebene%%%Ein suffizientes Industrie- und Konsumsystem",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2134,7 +2242,7 @@
   },
   {
     "idlien": "108%%%2%%%Projekt___Ebene%%%Ein suffizientes Industrie- und Konsumsystem",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2143,7 +2251,7 @@
   },
   {
     "idlien": "108%%%2%%%Projekt___Ebene%%%Ein suffizientes Industrie- und Konsumsystem",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2152,7 +2260,7 @@
   },
   {
     "idlien": "108%%%2%%%Projekt___Ebene%%%Ein suffizientes Industrie- und Konsumsystem",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2233,7 +2341,7 @@
   },
   {
     "idlien": "111%%%2%%%Projekt___Ebene%%%Europäische Suffizienz – Begleitung der öffentlichen Hand",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2242,7 +2350,7 @@
   },
   {
     "idlien": "111%%%2%%%Projekt___Ebene%%%Europäische Suffizienz – Begleitung der öffentlichen Hand",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2251,7 +2359,7 @@
   },
   {
     "idlien": "111%%%2%%%Projekt___Ebene%%%Europäische Suffizienz – Begleitung der öffentlichen Hand",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2260,7 +2368,7 @@
   },
   {
     "idlien": "111%%%2%%%Projekt___Ebene%%%Europäische Suffizienz – Begleitung der öffentlichen Hand",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2269,7 +2377,7 @@
   },
   {
     "idlien": "112%%%2%%%Projekt___Ebene%%%Europäische Suffizienz – Koordination der Massnahmen, Dokumentation und Verbreitung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2278,7 +2386,7 @@
   },
   {
     "idlien": "112%%%2%%%Projekt___Ebene%%%Europäische Suffizienz – Koordination der Massnahmen, Dokumentation und Verbreitung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2287,7 +2395,7 @@
   },
   {
     "idlien": "112%%%2%%%Projekt___Ebene%%%Europäische Suffizienz – Koordination der Massnahmen, Dokumentation und Verbreitung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2296,7 +2404,7 @@
   },
   {
     "idlien": "112%%%2%%%Projekt___Ebene%%%Europäische Suffizienz – Koordination der Massnahmen, Dokumentation und Verbreitung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2305,7 +2413,7 @@
   },
   {
     "idlien": "114%%%2%%%Projekt___Ebene%%%Interreg - Transéco",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2314,7 +2422,7 @@
   },
   {
     "idlien": "114%%%2%%%Projekt___Ebene%%%Interreg - Transéco",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2323,7 +2431,7 @@
   },
   {
     "idlien": "114%%%2%%%Projekt___Ebene%%%Interreg - Transéco",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2332,7 +2440,7 @@
   },
   {
     "idlien": "114%%%2%%%Projekt___Ebene%%%Interreg - Transéco",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2341,7 +2449,7 @@
   },
   {
     "idlien": "115%%%2%%%Projekt___Ebene%%%Mobilität und Klettern – Ein suffizienter Bergtourismus",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2350,7 +2458,7 @@
   },
   {
     "idlien": "115%%%2%%%Projekt___Ebene%%%Mobilität und Klettern – Ein suffizienter Bergtourismus",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2359,7 +2467,7 @@
   },
   {
     "idlien": "115%%%2%%%Projekt___Ebene%%%Mobilität und Klettern – Ein suffizienter Bergtourismus",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2368,7 +2476,7 @@
   },
   {
     "idlien": "115%%%2%%%Projekt___Ebene%%%Mobilität und Klettern – Ein suffizienter Bergtourismus",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2377,7 +2485,7 @@
   },
   {
     "idlien": "116%%%2%%%Projekt___Ebene%%%Admin",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2386,7 +2494,16 @@
   },
   {
     "idlien": "116%%%2%%%Projekt___Ebene%%%Admin",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Admin"
+  },
+  {
+    "idlien": "116%%%2%%%Projekt___Ebene%%%Admin",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2395,7 +2512,16 @@
   },
   {
     "idlien": "116%%%2%%%Projekt___Ebene%%%Admin",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Admin"
+  },
+  {
+    "idlien": "116%%%2%%%Projekt___Ebene%%%Admin",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2404,7 +2530,25 @@
   },
   {
     "idlien": "116%%%2%%%Projekt___Ebene%%%Admin",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Admin"
+  },
+  {
+    "idlien": "116%%%2%%%Projekt___Ebene%%%Admin",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Admin"
+  },
+  {
+    "idlien": "116%%%2%%%Projekt___Ebene%%%Admin",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2413,7 +2557,7 @@
   },
   {
     "idlien": "117%%%2%%%Projekt___Ebene%%%RH",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2422,7 +2566,16 @@
   },
   {
     "idlien": "117%%%2%%%Projekt___Ebene%%%RH",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "RH"
+  },
+  {
+    "idlien": "117%%%2%%%Projekt___Ebene%%%RH",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2431,7 +2584,16 @@
   },
   {
     "idlien": "117%%%2%%%Projekt___Ebene%%%RH",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "RH"
+  },
+  {
+    "idlien": "117%%%2%%%Projekt___Ebene%%%RH",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2440,7 +2602,25 @@
   },
   {
     "idlien": "117%%%2%%%Projekt___Ebene%%%RH",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "RH"
+  },
+  {
+    "idlien": "117%%%2%%%Projekt___Ebene%%%RH",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "RH"
+  },
+  {
+    "idlien": "117%%%2%%%Projekt___Ebene%%%RH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2449,7 +2629,7 @@
   },
   {
     "idlien": "118%%%2%%%Projekt___Ebene%%%Comm",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2458,7 +2638,7 @@
   },
   {
     "idlien": "118%%%2%%%Projekt___Ebene%%%Comm",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2467,7 +2647,7 @@
   },
   {
     "idlien": "118%%%2%%%Projekt___Ebene%%%Comm",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2476,7 +2656,7 @@
   },
   {
     "idlien": "118%%%2%%%Projekt___Ebene%%%Comm",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2485,7 +2665,7 @@
   },
   {
     "idlien": "119%%%2%%%Projekt___Ebene%%%Finanzierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2494,7 +2674,16 @@
   },
   {
     "idlien": "119%%%2%%%Projekt___Ebene%%%Finanzierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Finanzierung"
+  },
+  {
+    "idlien": "119%%%2%%%Projekt___Ebene%%%Finanzierung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2503,7 +2692,16 @@
   },
   {
     "idlien": "119%%%2%%%Projekt___Ebene%%%Finanzierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Finanzierung"
+  },
+  {
+    "idlien": "119%%%2%%%Projekt___Ebene%%%Finanzierung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2512,7 +2710,25 @@
   },
   {
     "idlien": "119%%%2%%%Projekt___Ebene%%%Finanzierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung, 4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Finanzierung"
+  },
+  {
+    "idlien": "119%%%2%%%Projekt___Ebene%%%Finanzierung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Finanzierung"
+  },
+  {
+    "idlien": "119%%%2%%%Projekt___Ebene%%%Finanzierung",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2521,7 +2737,7 @@
   },
   {
     "idlien": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2530,7 +2746,7 @@
   },
   {
     "idlien": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2539,7 +2755,7 @@
   },
   {
     "idlien": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2548,7 +2764,7 @@
   },
   {
     "idlien": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2557,7 +2773,7 @@
   },
   {
     "idlien": "121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2566,7 +2782,7 @@
   },
   {
     "idlien": "121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2575,7 +2791,7 @@
   },
   {
     "idlien": "121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2584,7 +2800,7 @@
   },
   {
     "idlien": "121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2593,7 +2809,7 @@
   },
   {
     "idlien": "124%%%2%%%Projekt___Ebene%%%Nationalratswahlen 2027: Die politische Aktivierung der Suffizienz vorbereiten",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2602,7 +2818,7 @@
   },
   {
     "idlien": "124%%%2%%%Projekt___Ebene%%%Nationalratswahlen 2027: Die politische Aktivierung der Suffizienz vorbereiten",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2611,7 +2827,7 @@
   },
   {
     "idlien": "124%%%2%%%Projekt___Ebene%%%Nationalratswahlen 2027: Die politische Aktivierung der Suffizienz vorbereiten",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2620,7 +2836,7 @@
   },
   {
     "idlien": "124%%%2%%%Projekt___Ebene%%%Nationalratswahlen 2027: Die politische Aktivierung der Suffizienz vorbereiten",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2629,7 +2845,7 @@
   },
   {
     "idlien": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2638,7 +2854,7 @@
   },
   {
     "idlien": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2647,7 +2863,7 @@
   },
   {
     "idlien": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2656,7 +2872,7 @@
   },
   {
     "idlien": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2665,7 +2881,7 @@
   },
   {
     "idlien": "127%%%2%%%Projekt___Ebene%%%Ein umweltbewusstes Bergführerbüro",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2674,7 +2890,7 @@
   },
   {
     "idlien": "127%%%2%%%Projekt___Ebene%%%Ein umweltbewusstes Bergführerbüro",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2683,7 +2899,7 @@
   },
   {
     "idlien": "127%%%2%%%Projekt___Ebene%%%Ein umweltbewusstes Bergführerbüro",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2692,7 +2908,7 @@
   },
   {
     "idlien": "127%%%2%%%Projekt___Ebene%%%Ein umweltbewusstes Bergführerbüro",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2701,7 +2917,7 @@
   },
   {
     "idlien": "128%%%2%%%Projekt___Ebene%%%Suffizienz, Biodiversität und Komfort an Bahnhöfen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2710,7 +2926,7 @@
   },
   {
     "idlien": "128%%%2%%%Projekt___Ebene%%%Suffizienz, Biodiversität und Komfort an Bahnhöfen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2719,7 +2935,7 @@
   },
   {
     "idlien": "128%%%2%%%Projekt___Ebene%%%Suffizienz, Biodiversität und Komfort an Bahnhöfen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2728,7 +2944,7 @@
   },
   {
     "idlien": "128%%%2%%%Projekt___Ebene%%%Suffizienz, Biodiversität und Komfort an Bahnhöfen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2737,7 +2953,7 @@
   },
   {
     "idlien": "129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2746,7 +2962,7 @@
   },
   {
     "idlien": "129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2755,7 +2971,7 @@
   },
   {
     "idlien": "129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2764,7 +2980,7 @@
   },
   {
     "idlien": "129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2773,7 +2989,7 @@
   },
   {
     "idlien": "130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
-    "elementparent": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen, 129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
+    "elementparent": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
     "ebene": "3%%%Module___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2782,7 +2998,16 @@
   },
   {
     "idlien": "130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
-    "elementparent": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen, 129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
+    "elementparent": "129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln."
+  },
+  {
+    "idlien": "130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
+    "elementparent": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
     "ebene": "3%%%Module___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2791,7 +3016,16 @@
   },
   {
     "idlien": "130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
-    "elementparent": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen, 129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
+    "elementparent": "129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln."
+  },
+  {
+    "idlien": "130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
+    "elementparent": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
     "ebene": "3%%%Module___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2800,7 +3034,25 @@
   },
   {
     "idlien": "130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
-    "elementparent": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen, 129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
+    "elementparent": "129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Développer les lignes directrices d'une formation pour politicien.nes et technicien.nes."
+  },
+  {
+    "idlien": "130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
+    "elementparent": "126%%%2%%%Projekt___Ebene%%%Wahrnehmung des thermischen Komforts in Schulen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln."
+  },
+  {
+    "idlien": "130%%%3%%%Module___Ebene%%%Leitlinien für eine Weiterbildung von Politiker:innen und Fachpersonen entwickeln.",
+    "elementparent": "129%%%2%%%Projekt___Ebene%%%Suffizienz-Botschafter:innen",
     "ebene": "3%%%Module___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2809,7 +3061,7 @@
   },
   {
     "idlien": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2818,7 +3070,7 @@
   },
   {
     "idlien": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2827,7 +3079,7 @@
   },
   {
     "idlien": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2836,7 +3088,7 @@
   },
   {
     "idlien": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
-    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "ebene": "2%%%Projekt___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -2845,7 +3097,7 @@
   },
   {
     "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
-    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien, 131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
     "ebene": "3%%%Module___Ebene",
     "ordre": "1",
     "publication": "Öffentlich",
@@ -2854,7 +3106,25 @@
   },
   {
     "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
-    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien, 131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor"
+  },
+  {
+    "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
+    "elementparent": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor"
+  },
+  {
+    "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
+    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
     "ebene": "3%%%Module___Ebene",
     "ordre": "1",
     "publication": "Öffentlich",
@@ -2863,7 +3133,25 @@
   },
   {
     "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
-    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien, 131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor"
+  },
+  {
+    "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
+    "elementparent": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor"
+  },
+  {
+    "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
+    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
     "ebene": "3%%%Module___Ebene",
     "ordre": "1",
     "publication": "Öffentlich",
@@ -2872,7 +3160,43 @@
   },
   {
     "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
-    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien, 131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor"
+  },
+  {
+    "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
+    "elementparent": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor"
+  },
+  {
+    "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
+    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor"
+  },
+  {
+    "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "1",
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor"
+  },
+  {
+    "idlien": "132%%%3%%%Module___Ebene%%%Massnahmenpaketen Entwiklung Entwicklung von Massnahmenpaketen für den Gebäudesektor",
+    "elementparent": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
     "ebene": "3%%%Module___Ebene",
     "ordre": "1",
     "publication": "Öffentlich",
@@ -3349,7 +3673,7 @@
   },
   {
     "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
-    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung, 121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen, 131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
     "ebene": "3%%%Module___Ebene",
     "ordre": "5",
     "publication": "Öffentlich",
@@ -3358,7 +3682,25 @@
   },
   {
     "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
-    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung, 121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen, 131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "elementparent": "121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "5",
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Backend und Frontends"
+  },
+  {
+    "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
+    "elementparent": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "5",
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Backend und Frontends"
+  },
+  {
+    "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
+    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
     "ebene": "3%%%Module___Ebene",
     "ordre": "5",
     "publication": "Öffentlich",
@@ -3367,7 +3709,25 @@
   },
   {
     "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
-    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung, 121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen, 131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "elementparent": "121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "5",
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Backend und Frontends"
+  },
+  {
+    "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
+    "elementparent": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "5",
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Backend und Frontends"
+  },
+  {
+    "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
+    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
     "ebene": "3%%%Module___Ebene",
     "ordre": "5",
     "publication": "Öffentlich",
@@ -3376,7 +3736,43 @@
   },
   {
     "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
-    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung, 121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen, 131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "elementparent": "121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "5",
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Backend und Frontends"
+  },
+  {
+    "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
+    "elementparent": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "5",
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Backend und Frontends"
+  },
+  {
+    "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
+    "elementparent": "71%%%2%%%Projekt___Ebene%%%Landwirtschaft und Ernärung: Massnahmenheffte und Modelierung",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "5",
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Backend und Frontends"
+  },
+  {
+    "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
+    "elementparent": "121%%%2%%%Projekt___Ebene%%%Eine Plattform für Suffizienz – gemeinsame Werkzeuge und Ressourcen",
+    "ebene": "3%%%Module___Ebene",
+    "ordre": "5",
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Backend und Frontends"
+  },
+  {
+    "idlien": "150%%%3%%%Module___Ebene%%%Backend und Frontends",
+    "elementparent": "131%%%2%%%Projekt___Ebene%%%Gebäude: Massnahmenheffte und Modelierung",
     "ebene": "3%%%Module___Ebene",
     "ordre": "5",
     "publication": "Öffentlich",
@@ -3421,7 +3817,7 @@
   },
   {
     "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
-    "elementparent": "24%%%4%%%Aktivität___Ebene%%%Mobilisierung, 104%%%2%%%Projekt___Ebene%%%Politik Massnahmen, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien, 142%%%3%%%Module___Ebene%%%Debatte moderieren",
+    "elementparent": "24%%%3%%%Module___Ebene%%%Mobilisierung",
     "ebene": "4%%%Aktivität___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -3430,7 +3826,34 @@
   },
   {
     "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
-    "elementparent": "24%%%4%%%Aktivität___Ebene%%%Mobilisierung, 104%%%2%%%Projekt___Ebene%%%Politik Massnahmen, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien, 142%%%3%%%Module___Ebene%%%Debatte moderieren",
+    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "142%%%3%%%Module___Ebene%%%Debatte moderieren",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "24%%%3%%%Module___Ebene%%%Mobilisierung",
     "ebene": "4%%%Aktivität___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -3439,7 +3862,34 @@
   },
   {
     "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
-    "elementparent": "24%%%4%%%Aktivität___Ebene%%%Mobilisierung, 104%%%2%%%Projekt___Ebene%%%Politik Massnahmen, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien, 142%%%3%%%Module___Ebene%%%Debatte moderieren",
+    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "142%%%3%%%Module___Ebene%%%Debatte moderieren",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "24%%%3%%%Module___Ebene%%%Mobilisierung",
     "ebene": "4%%%Aktivität___Ebene",
     "ordre": null,
     "publication": "Öffentlich",
@@ -3448,7 +3898,61 @@
   },
   {
     "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
-    "elementparent": "24%%%4%%%Aktivität___Ebene%%%Mobilisierung, 104%%%2%%%Projekt___Ebene%%%Politik Massnahmen, 120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien, 142%%%3%%%Module___Ebene%%%Debatte moderieren",
+    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "142%%%3%%%Module___Ebene%%%Debatte moderieren",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "24%%%3%%%Module___Ebene%%%Mobilisierung",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "104%%%2%%%Projekt___Ebene%%%Politik Massnahmen",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "120%%%2%%%Projekt___Ebene%%%Dokumentation und Quantifizierung: Bibliothek, Modellierung und Szenarien",
+    "ebene": "4%%%Aktivität___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Mobilisierungsworkshop"
+  },
+  {
+    "idlien": "155%%%4%%%Aktivität___Ebene%%%Mobilisierungsworkshop",
+    "elementparent": "142%%%3%%%Module___Ebene%%%Debatte moderieren",
     "ebene": "4%%%Aktivität___Ebene",
     "ordre": null,
     "publication": "Öffentlich",

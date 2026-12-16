@@ -155,14 +155,64 @@ button {
 }
 
 
+.organization-control {
+    position: relative;
+}
+
+.organization-toggle {
+    padding: 7px 12px;
+    border: none;
+    background-color: transparent;
+    font-weight: 600;
+}
+
+.organization-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 100;
+    min-width: 260px;
+    padding: 6px 0;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.organization-control:hover .organization-menu,
+.organization-control:focus-within .organization-menu {
+    display: block;
+}
+
+.organization-menu button {
+    display: block;
+    width: 100%;
+    padding: 8px 14px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.organization-menu button:hover {
+    background-color: #edf5f1;
+}
+
+.organization-menu button.active {
+    background-color: var(--color-primary);
+    color: #173d32;
+    font-weight: 600;
+}
+
 /* =========================================================
-   5. NAVIGATION PRINCIPALE
+   5. NAVIGATION PRINCIPALE (MENUS DÉROULANTS)
    ========================================================= */
 
 #main-navigation {
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 25px;
     margin-top: 20px;
     padding: 15px;
     background-color: var(--color-white);
@@ -170,31 +220,64 @@ button {
     box-shadow: var(--box-shadow);
 }
 
-#main-navigation > div {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
+.nav-group {
+    position: relative;
 }
 
-#main-navigation button {
+.nav-category {
+    display: inline-block;
     padding: 8px 14px;
     border: 1px solid var(--color-border);
     border-radius: 5px;
     background-color: #ffffff;
     color: var(--color-text);
+    font-weight: 600;
+    cursor: pointer;
     transition: all 0.2s;
 }
 
-#main-navigation button:hover {
+.nav-category:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    text-decoration: none;
+}
+
+.nav-group:hover .nav-category,
+.nav-group:focus-within .nav-category {
     background-color: var(--color-primary);
     border-color: var(--color-primary);
 }
 
-#main-navigation button.active {
-    background-color: var(--color-primary);
-    border-color: var(--color-primary);
-    font-weight: 600;
+.nav-dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 100;
+    min-width: 220px;
+    padding: 8px 0;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.nav-group:hover .nav-dropdown,
+.nav-group:focus-within .nav-dropdown {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-option {
+    padding: 8px 16px;
+    color: var(--color-text);
+    white-space: nowrap;
+}
+
+.nav-option:hover {
+    background-color: #edf5f1;
+    color: #397d67;
+    text-decoration: none;
 }
 
 
@@ -239,6 +322,28 @@ button {
    7. CARTES DE PROJETS
    ========================================================= */
 
+/* Imbrication des sous-boîtes */
+.project-card .sub-level {
+    margin-top: 12px;
+    border-left: 4px solid var(--color-primary);
+}
+
+.project-card .sub-level .project-header h3 {
+    font-size: 16px;
+}
+
+/* Niveau 2 et plus : bordure plus discrète */
+.project-card .sub-level-2,
+.project-card .sub-level-3 {
+    border-left-color: var(--color-orange);
+}
+
+.project-card .sub-level-2 .project-header h3,
+.project-card .sub-level-3 .project-header h3 {
+    font-size: 15px;
+}
+
+
 .project-card {
     margin-bottom: 15px;
     padding: 18px 20px;
@@ -263,6 +368,44 @@ button {
     flex-wrap: wrap;
     gap: 7px;
     margin-top: 12px;
+}
+
+.project-card .project-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.project-card .project-toggle {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    background-color: #e8f3ef;
+    color: #315b4d;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.project-card.open .project-toggle {
+    transform: rotate(45deg);
+}
+
+.project-card .project-body {
+    display: none;
+    margin-top: 12px;
+}
+
+.project-card.open .project-body {
+    display: block;
 }
 
 
@@ -510,4 +653,151 @@ a:hover {
         padding: 15px;
     }
 
+}
+
+.entity-overview {
+    margin-bottom: 30px;
+}
+
+.overview-eyebrow {
+    margin: 0 0 8px 0;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+}
+
+.overview-hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.overview-title {
+    flex: 1 1 380px;
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.15;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.overview-intro {
+    flex: 1 1 320px;
+    margin: 0;
+    font-size: 16px;
+    color: #444444;
+}
+
+.overview-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.overview-card {
+    position: relative;
+    padding: 24px 20px 20px 20px;
+    background: linear-gradient(180deg, #eef6f2 0%, #ffffff 45%);
+    border: 1px solid var(--color-border);
+    border-top: 5px solid var(--color-primary);
+    border-radius: 10px;
+}
+
+/* Variantes de couleur : 2e carte orange, 3e bleu — décalées avec les flèches */
+.overview-card:nth-child(3n + 2) {
+    border-top-color: var(--color-orange);
+    background: linear-gradient(180deg, #fdf4e3 0%, #ffffff 45%);
+}
+
+.overview-card:nth-child(3n + 3) {
+    border-top-color: #4a7fb5;
+    background: linear-gradient(180deg, #eaf1f8 0%, #ffffff 45%);
+}
+
+
+.overview-card h3 {
+    margin: 0 0 10px 0;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.overview-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* Flèche entre les cartes (écrans larges uniquement) */
+@media (min-width: 901px) {
+
+    .overview-card:not(:first-child)::before {
+        content: "→";
+        position: absolute;
+        left: -22px;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 18px;
+        color: #999999;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .overview-title {
+        font-size: 28px;
+    }
+
+    .overview-hero {
+        gap: 15px;
+    }
+
+}
+
+.overview-axes-title {
+    margin: 30px 0 15px 0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.overview-card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.overview-card-link:hover {
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.entity-overview {
+    margin-bottom: 40px;
+}
+
+.overview-cards-menu {
+    margin-bottom: 40px;
+}
+
+.overview-standalone-title {
+    margin: 0 0 10px 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.sub-level-parents {
+    margin: 8px 0 0 0;
+    padding: 6px 10px;
+    font-size: 12px;
+    color: var(--color-muted);
+    background-color: #f0f6f3;
+    border-radius: 5px;
+}
+
+.sub-level-parents strong {
+    color: #315b4d;
 }

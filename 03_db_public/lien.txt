@@ -1,0 +1,92 @@
+[
+  {
+    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "elementparent": null,
+    "ebene": "1%%%Organisme___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Netzwerk Suffizenz Schweiz"
+  },
+  {
+    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "elementparent": null,
+    "ebene": "1%%%Organisme___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Netzwerk Suffizenz Schweiz"
+  },
+  {
+    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "elementparent": null,
+    "ebene": "1%%%Organisme___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Réseau sobriété"
+  },
+  {
+    "idlien": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "elementparent": null,
+    "ebene": "1%%%Organisme___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Ciao"
+  },
+  {
+    "idlien": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Pilot Romandie: Suffizienz in Gemeinden."
+  },
+  {
+    "idlien": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "en",
+    "lien": "Pilot Romandie: Suffizienz in Gemeinden."
+  },
+  {
+    "idlien": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "fr",
+    "lien": "Pilote Romandie, quelle sobriété dans ma commune?"
+  },
+  {
+    "idlien": "2%%%2%%%Projekt___Ebene%%%Pilot Romandie: Suffizienz in Gemeinden.",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "it",
+    "lien": "Pilot Romandie: Suffizienz in Gemeinden."
+  },
+  {
+    "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
+    "elementparent": "1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Tournesol"
+  },
+  {
+    "idlien": "3%%%2%%%Projekt___Ebene%%%Tournesol",
+    "elementparent": "4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "ebene": "2%%%Projekt___Ebene",
+    "ordre": null,
+    "publication": "Öffentlich",
+    "langue": "de",
+    "lien": "Tournesol"
+  }
+]

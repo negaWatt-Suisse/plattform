@@ -49,7 +49,7 @@
     "data": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, 21, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, 48, 48, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, 300, 160, image.png, cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, 8203, image/png, True, 332, 56, 2026-12-09T14:41:35.561335+00:00",
     "iddocumentation": null,
     "ordre": null,
-    "lien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "lien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "langue": "de",
     "fichier": ""
   },
@@ -58,7 +58,7 @@
     "data": "https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/user_files/cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/tiny/cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, 21, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/small/cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, 48, 48, https://baserow-backend-production20240528124524339000000001.s3.amazonaws.com/thumbnails/card_cover/cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, 300, 160, image.png, cl2Ia8MJBldmpdnFXF6PhbJl1hsCPZja_f6a89d9b51ac405b1f81b93405d9995fbf65ae6b7a3e6f636747039d4ad457f8.png, 8203, image/png, True, 332, 56, 2026-12-09T14:41:35.561335+00:00",
     "iddocumentation": null,
     "ordre": null,
-    "lien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz; Ressourcen, Austauch, Umsetzung",
+    "lien": "LLL1%%%1%%%Organisme___Ebene%%%Netzwerk Suffizenz Schweiz",
     "langue": "fr",
     "fichier": ""
   },
@@ -68,6 +68,15 @@
     "iddocumentation": null,
     "ordre": null,
     "lien": "LLL4%%%1%%%Organisme___Ebene%%%négaWatt-CH",
+    "langue": "de",
+    "fichier": ""
+  },
+  {
+    "idfichier": "38",
+    "data": null,
+    "iddocumentation": null,
+    "ordre": null,
+    "lien": null,
     "langue": "de",
     "fichier": ""
   }
