@@ -162,6 +162,54 @@ function visibleDocumentation() {
    5. TRADUCTIONS ET FORMATTAGE
    ========================================================= */
 
+
+function cleanMenuLabel(label) {
+
+    return String(label)
+        .replace(/\\_/g, "_")
+        .split("___")[0]
+        .trim();
+
+}
+
+function getTranslatedMenuLabel(token) {
+
+    const normalized = String(token).replace(/^[^%]*%%%/, "");
+    const lang = currentLanguage();
+
+    const translation = getTable("traduction").find(row =>
+        value(row, "idtag") === normalized &&
+        value(row, "langue") === lang
+    );
+
+    if (translation) {
+        return cleanMenuLabel(value(translation, "trad"));
+    }
+
+    const tag = getTable("tag").find(row =>
+        value(row, "idtag") === normalized &&
+        value(row, "langue") === lang
+    );
+
+    if (tag) {
+        return cleanMenuLabel(value(tag, "tag"));
+    }
+
+    const fallback = getTable("tag").find(row =>
+        value(row, "idtag") === normalized
+    );
+
+    return fallback
+        ? cleanMenuLabel(value(fallback, "tag"))
+        : normalized.split("___")[0];
+}
+
+
+function isTitelType(type) {
+    return String(type).includes("112%%%Titel___Dokumentation");
+}
+
+
 function formatLink(title, id, showId = true) {
 
     if (!showId) {
@@ -252,6 +300,140 @@ function formatLevel(idtag) {
    6. NAVIGATION ET CATÉGORIES
    ========================================================= */
 
+function renderEinleitungNavigation() {
+
+    const container = document.getElementById("einleitung-navigation");
+
+    if (!container) {
+        return;
+    }
+
+    const organizationToken = getOrganizationToken();
+
+    // Documentations de CET organisme portant un menu de famille
+    // Web ou Projekttype (Ziel, Einleitung, ...), hors Blog.
+    const orgBare = organizationToken.replace(/^[^%]*%%%/, "");
+
+    const menuDocs = visibleDocumentation()
+        .filter(row =>
+            value(row, "idlien").replace(/^LLL/, "").replace(/^[^%]*%%%/, "") === orgBare &&
+            value(row, "menu") &&
+            (
+                value(row, "menu").includes("___Web") ||
+                value(row, "menu").includes("___Projekttype")
+            ) &&
+            !value(row, "type").replace(/^[^%]*%%%/, "").includes("Blog___Web")
+        )
+        .flatMap(row =>
+            value(row, "menu").split(",").map(token => ({
+                token: token.trim(),
+                ordre: value(row, "ordremenu")
+            }))
+        )
+        .filter(item => item.token);
+
+    // Dédoublonnage en conservant le premier ordremenu rencontré.
+    const seenTokens = new Set();
+
+    const uniqueItems = menuDocs.filter(item => {
+
+        if (seenTokens.has(item.token)) {
+            return false;
+        }
+
+        seenTokens.add(item.token);
+
+        return true;
+
+    });
+
+    // Tri par ordremenu (numérique si possible, sinon alphabétique).
+    uniqueItems.sort((a, b) => {
+
+        if (!a.ordre && !b.ordre) {
+            return 0;
+        }
+
+        if (!a.ordre) {
+            return 1;
+        }
+
+        if (!b.ordre) {
+            return -1;
+        }
+
+        const numA = parseFloat(a.ordre);
+        const numB = parseFloat(b.ordre);
+
+        if (!isNaN(numA) && !isNaN(numB)) {
+            return numA - numB;
+        }
+
+        return String(a.ordre).localeCompare(String(b.ordre));
+
+    });
+
+    // 3-5. Libellés traduits.
+    const items = uniqueItems.map(item => {
+
+        const parts = item.token.split("___");
+
+        return {
+            token: item.token,
+            label: getTranslatedMenuLabel(item.token),
+            family: parts.length === 2 ? parts[1] : "",
+            slug: slugify(parts[0])
+        };
+
+    }).filter(item => item.family);
+
+    container.innerHTML = `
+        <div class="einleitung-bar">
+
+            <div class="einleitung-menu">
+
+                <a href="#"
+                   class="einleitung-home ${state.route.family === "Organisme" ? "active" : ""}"
+                   data-route-family="Organisme"
+                   data-route-token=""
+                   data-route-slug="home"
+                   aria-label="Accueil">
+
+                    ⌂
+
+                </a>
+
+                ${items.map(item => `
+                    <a href="#"
+                       class="einleitung-item ${item.token === state.route.token ? "active" : ""}"
+                       data-route-family="${escapeHTML(item.family)}"
+                       data-route-token="${escapeHTML(item.token)}"
+                       data-route-slug="${escapeHTML(item.slug)}">
+
+                        ${escapeHTML(item.label)}
+
+                    </a>
+                `).join("")}
+
+            </div>
+
+            <div class="einleitung-languages">
+
+                ${LANGUAGES.map(language => `
+                    <button data-language="${language}"
+                            class="${language === state.language ? "active" : ""}">
+
+                        ${language.toUpperCase()}
+
+                    </button>
+                `).join("")}
+
+            </div>
+
+        </div>
+    `;
+}
+
 function getMenuEntries() {
 
     const rows = visibleDocumentation().filter(row =>
@@ -288,57 +470,6 @@ function getMenuEntries() {
 }
 
 
-function renderNavigation() {
-
-    const container = document.getElementById("main-navigation");
-
-    const entries = getMenuEntries();
-
-    const families = ["Akteur", "Projekttype", "Sektor"];
-
-    container.innerHTML = families.map(family => {
-
-        const options = entries.filter(
-            entry => entry.family === family
-        );
-
-        return `
-            <div class="nav-group nav-group-${slugify(family)}">
-
-                <a href="#"
-                   class="nav-category"
-                   data-route-family="${family}"
-                   data-route-token=""
-                   data-route-slug="${slugify(family)}">
-
-                    ${escapeHTML(family)}
-
-                </a>
-
-                <div class="nav-dropdown">
-
-                    ${options.map(option => `
-
-                        <a href="#"
-                           class="nav-option"
-                           data-route-family="${family}"
-                           data-route-token="${escapeHTML(option.token)}"
-                           data-route-slug="${slugify(option.tag)}">
-
-                            ${escapeHTML(option.tag)}
-
-                        </a>
-
-                    `).join("")}
-
-                </div>
-
-            </div>
-        `;
-
-    }).join("");
-
-}
 
 
 /* =========================================================
@@ -564,8 +695,6 @@ function renderOrganization() {
 
     document.getElementById("organization-logo").innerHTML = logo;
 
-    document.getElementById("organization-title").textContent = title;
-
 }
 
 
@@ -764,7 +893,6 @@ function parseStructuredDoc(markdown) {
             if (currentTarget === "card" && currentCard) {
                 currentCard.text += (currentCard.text ? " " : "") + trimmed;
             } else {
-                // Paragraphe d'intro : après le H1 ou le H2.
                 doc.intro += (doc.intro ? " " : "") + trimmed;
             }
 
@@ -775,6 +903,122 @@ function parseStructuredDoc(markdown) {
     return doc;
 
 }
+
+
+function renderCategorySection(title, text) {
+
+    return `
+
+        <section class="category-section">
+
+            <h2 class="category-title">
+                ${escapeHTML(title)}
+            </h2>
+
+            <div class="category-text markdown-content">
+                ${renderMarkdown(text)}
+            </div>
+
+        </section>
+
+    `;
+
+}
+
+
+function renderMenuCard(row) {
+
+    const doc = parseStructuredDoc(value(row, "documentation"));
+
+    const text = doc.intro || doc.cards
+        .map(card => card.text)
+        .join(" ");
+
+    const menu = value(row, "menu");
+
+    const parts = menu.split("___");
+
+    const moreLabels = {
+        de: "Mehr erfahren",
+        fr: "En savoir plus",
+        it: "Per saperne di più",
+        en: "Read more"
+    };
+
+    return `
+
+        <a href="#"
+           class="overview-card overview-card-link"
+           data-route-family="${escapeHTML(parts[1])}"
+           data-route-token="${escapeHTML(menu)}"
+           data-route-slug="${escapeHTML(slugify(parts[0]))}">
+
+            <h3>${escapeHTML(doc.eyebrow || doc.title)}</h3>
+
+            <p>${escapeHTML(text)}</p>
+
+            <span class="overview-card-more">
+                ${escapeHTML(moreLabels[currentLanguage()] || moreLabels.de)}
+            </span>
+
+        </a>
+
+    `;
+
+}
+
+
+    // A
+function getNewsDocs(projectIds) {
+
+    const lang = currentLanguage();
+
+    // Documentations Blog, éventuellement restreintes à des projets.
+    const docs = visibleDocumentation().filter(row => {
+
+        const docId = value(row, "idlien").replace(/^[^%]*%%%/, "");
+
+        return (
+            value(row, "type").replace(/^[^%]*%%%/, "") === "Blog___Web" &&
+            value(row, "documentation") &&
+            (projectIds
+                ? projectIds.some(pid =>
+                      pid.replace(/^[^%]*%%%/, "") === docId ||
+                      pid === docId
+                  )
+                : true)
+        );
+
+    });
+
+    // Une ligne par contenu : langue courante, sinon de.
+    const docMap = new Map();
+
+    docs.forEach(row => {
+
+        const key = [
+            value(row, "idlien"),
+            value(row, "type"),
+            value(row, "date")
+        ].join("|");
+
+        const rowLang = value(row, "langue");
+
+        const priority = rowLang === lang ? 0 : rowLang === "de" ? 1 : 2;
+
+        const existing = docMap.get(key);
+
+        if (!existing || priority < existing.priority) {
+            docMap.set(key, { row, priority });
+        }
+
+    });
+
+    return sortByOrdre([...docMap.values()].map(entry => entry.row));
+
+}
+
+
 
 
 function renderStructuredOverview(markdown) {
@@ -837,34 +1081,155 @@ function getAxesLabel() {
 
 }
 
+function sortByOrdre(rows, column = "ordrerubrique") {
 
-function renderEntityOverview(entityId) {
+    return [...rows].sort((a, b) => {
+
+        const ordreA = value(a, column);
+        const ordreB = value(b, column);
+
+        if (!ordreA && !ordreB) {
+            return 0;
+        }
+
+        if (!ordreA) {
+            return 1;
+        }
+
+        if (!ordreB) {
+            return -1;
+        }
+
+        const numA = parseFloat(ordreA);
+        const numB = parseFloat(ordreB);
+
+        if (!isNaN(numA) && !isNaN(numB)) {
+            return numA - numB;
+        }
+
+        return ordreA.localeCompare(ordreB);
+
+    });
+
+}
+
+function getNetworkLabel() {
+
+    const labels = {
+        de: "Das Netzwerk",
+        fr: "Le réseau",
+        it: "La rete",
+        en: "The network"
+    };
+
+    return labels[currentLanguage()] || labels.de;
+
+}
+
+function getNewsLabel() {
+
+    const labels = {
+        de: "Aktualität",
+        fr: "Actualité",
+        it: "Attualità",
+        en: "News"
+    };
+
+    return labels[currentLanguage()] || labels.de;
+
+}
+
+
+
+
+function renderNewsSection(docs) {
+
+    if (!docs.length) {
+        return "";
+    }
+
+    return `
+        <h2 class="overview-axes-title">
+            ${escapeHTML(getNewsLabel())}
+        </h2>
+
+        <div class="overview-cards overview-cards-menu">
+
+            ${docs.map(row => {
+
+                const parsed = parseStructuredDoc(value(row, "documentation"));
+
+                const text = parsed.intro || parsed.cards
+                    .map(card => card.text).join(" ");
+
+                return `
+                    <div class="overview-card news-card">
+
+                        <h3>${escapeHTML(parsed.eyebrow || parsed.title)}</h3>
+
+                        ${value(row, "date")
+                            ? `<p class="news-date">
+                                   ${escapeHTML(value(row, "date"))}
+                               </p>`
+                            : ""
+                        }
+
+                        <p>${escapeHTML(text)}</p>
+
+                    </div>
+                `;
+
+            }).join("")}
+
+        </div>
+    `;
+
+}
+
+
+function getActionsLabel() {
+
+    const labels = {
+        de: "Unsere Aktionen",
+        fr: "Nos actions",
+        it: "Le nostre azioni",
+        en: "Our actions"
+    };
+
+    return labels[currentLanguage()] || labels.de;
+
+}
+
+
+function renderEntityOverview(entityId, newsHTML = "") {
 
     const lang = currentLanguage();
 
-    // 1. Documentations SANS menu : rendu structuré (hero + cartes).
-    const docs = visibleDocumentation().filter(row =>
+    const orgDocs = visibleDocumentation().filter(row =>
         value(row, "idlien") === entityId &&
-        value(row, "langue") === lang &&
-        !value(row, "menu") &&
         value(row, "documentation")
     );
 
-    // 2. Documentations AVEC menu (type Beschreibung) :
-    //    affichées côte à côte sous forme de cartes-liens.
-    const menuDocs = visibleDocumentation().filter(row =>
-        value(row, "idlien") === entityId &&
-        value(row, "langue") === lang &&
-        value(row, "menu") &&
-        value(row, "type").includes("40%%%Beschreibung___Dokumentation") &&
-        value(row, "documentation")
-    );
+    // ------------------------------------------------------------------
+    // Blocs de rendu, chacun avec son ordrerubrique, triés ensuite.
+    // ------------------------------------------------------------------
+    const blocks = [];
 
-    const uniqueMenuDocs = [];
+    // 1. Rubriques structurées : tout ce qui n'est PAS de type Einleitung
+    //    (Ziel, Titel, ...), avec ou sans menu, triées par ordrerubrique.
+    const plainDocs = sortByOrdre(orgDocs.filter(row =>
+        (
+            !value(row, "type").includes("Einleitung___Dokumentation") ||
+            !value(row, "menu")
+        ) &&
+        !value(row, "menu").includes("___Projekttype") &&
+        value(row, "langue") === lang
+    ));
 
-    const seen = new Set();
+    // Dédoublonnage et construction des blocs.
+    const seenDocs = new Set();
 
-    menuDocs.forEach(row => {
+    plainDocs.forEach(row => {
 
         const key = [
             value(row, "menu"),
@@ -873,67 +1238,261 @@ function renderEntityOverview(entityId) {
             value(row, "documentation")
         ].join("|");
 
-        if (!seen.has(key)) {
-            seen.add(key);
-            uniqueMenuDocs.push(row);
+        if (seenDocs.has(key)) {
+            return;
         }
+
+        seenDocs.add(key);
+
+        const rowType = value(row, "type");
+        const rowMenu = value(row, "menu").replace(/^[^%]*%%%/, "");
+
+        let html;
+
+        if (isTitelType(rowType)) {
+
+            // Titre géant, inchangé.
+            html = `<div class="display-title">
+                        ${escapeHTML(value(row, "documentation"))}
+                    </div>`;
+
+        } else if (rowMenu.includes("___Web")) {
+
+            // Rubrique pointant vers une page ___Web :
+            // rendu hero + bouton « En savoir plus » dessous.
+            const parts = rowMenu.split("___");
+
+            const moreLabels = {
+                de: "Mehr erfahren",
+                fr: "En savoir plus",
+                it: "Per saperne di più",
+                en: "Read more"
+            };
+
+            html = `
+                <div class="entity-overview overview-with-more">
+
+                    ${renderStructuredOverview(value(row, "documentation"))}
+
+                    <a href="#"
+                       class="btn btn-more overview-hero-more"
+                       data-route-family="${escapeHTML(parts[1])}"
+                       data-route-token="${escapeHTML(rowMenu)}"
+                       data-route-slug="${escapeHTML(slugify(parts[0]))}">
+
+                        ${escapeHTML(
+                            moreLabels[currentLanguage()] || moreLabels.de
+                        )}
+
+                    </a>
+
+                </div>
+            `;
+
+        } else {
+
+            // Rubrique sans page cible : rendu hero habituel.
+            html = renderStructuredOverview(value(row, "documentation"));
+
+        }
+
+        blocks.push({
+            ordre: value(row, "ordrerubrique"),
+            type: rowType,
+            html: html
+        });
 
     });
 
-    return `
-        ${docs.map(row =>
-            renderStructuredOverview(value(row, "documentation"))
-        ).join("")}
+    // 2. Cartes « Das Netzwerk » : construites depuis les TAGS ___Web.
+    const webTags = getTable("tag").filter(row =>
+        value(row, "idtag").includes("___Web") &&
+        value(row, "langue") === lang
+    );
 
-        ${uniqueMenuDocs.length
+    const seenWeb = new Set();
+
+    webTags.forEach(tagRow => {
+
+        const idtag = value(tagRow, "idtag");
+
+        if (seenWeb.has(idtag)) {
+            return;
+        }
+
+        seenWeb.add(idtag);
+
+        // Texte : l'Einleitung de l'organisme dont le menu correspond
+        // au tag (avec ou sans préfixe numérique).
+        const bareId = idtag.replace(/^[^%]*%%%/, "");
+
+        const doc = orgDocs.find(row =>
+            value(row, "type").includes("Einleitung___Dokumentation") &&
+            (
+                value(row, "menu") === idtag ||
+                value(row, "menu") === bareId
+            )
+        );
+
+        if (!doc) {
+            return;
+        }
+
+        const parsed = parseStructuredDoc(value(doc, "documentation"));
+
+        const text = parsed.intro || parsed.cards
+            .map(card => card.text)
+            .join(" ");
+
+        const parts = bareId.split("___");
+
+        const moreLabels = {
+            de: "Mehr erfahren",
+            fr: "En savoir plus",
+            it: "Per saperne di più",
+            en: "Read more"
+        };
+
+        blocks.push({
+            ordre: value(tagRow, "ordre") || value(doc, "ordrerubrique"),
+            type: "webcard",
+            html: `
+
+                <a href="#"
+                   class="overview-card overview-card-link"
+                   data-route-family="${escapeHTML(parts[1])}"
+                   data-route-token="${escapeHTML(bareId)}"
+                   data-route-slug="${escapeHTML(slugify(parts[0]))}">
+
+                    <h3>${escapeHTML(getTranslatedMenuLabel(bareId))}</h3>
+
+                    <p>${escapeHTML(text)}</p>
+
+                    <span class="overview-card-more">
+                        ${escapeHTML(moreLabels[currentLanguage()] || moreLabels.de)}
+                    </span>
+
+                </a>
+
+            `
+        });
+
+    });
+
+    // 3. Cartes « Nos actions » : tags ___Projekttype (comme avant,
+    //    via les documentations Einleitung).
+    const menuDocs = orgDocs.filter(row =>
+        value(row, "langue") === lang &&
+        value(row, "menu") &&
+        value(row, "type").includes("Einleitung___Dokumentation") &&
+        value(row, "menu").includes("___Projekttype")
+    );
+
+    const seenMenus = new Set();
+
+    const actionDocs = sortByOrdre(menuDocs.filter(row => {
+
+        const key = [
+            value(row, "menu"),
+            value(row, "type"),
+            value(row, "date"),
+            value(row, "documentation")
+        ].join("|");
+
+        if (seenMenus.has(key)) {
+            return false;
+        }
+
+        seenMenus.add(key);
+
+        return true;
+
+    }));
+
+    // ------------------------------------------------------------------
+    // Tri global des blocs par ordrerubrique, puis rendu.
+    // ------------------------------------------------------------------
+    blocks.sort((a, b) => {
+
+        const ordreA = String(a.ordre || "");
+        const ordreB = String(b.ordre || "");
+
+        if (!ordreA && !ordreB) {
+            return 0;
+        }
+
+        if (!ordreA) {
+            return 1;
+        }
+
+        if (!ordreB) {
+            return -1;
+        }
+
+        const numA = parseFloat(ordreA);
+        const numB = parseFloat(ordreB);
+
+        if (!isNaN(numA) && !isNaN(numB)) {
+            return numA - numB;
+        }
+
+        return ordreA.localeCompare(ordreB);
+
+    });
+
+    const titelBlocks = blocks.filter(block =>
+        isTitelType(block.type)
+    );
+
+    const contentBlocks = blocks.filter(block =>
+        !isTitelType(block.type) && block.type !== "webcard"
+    );
+
+    const webCardsHTML = blocks
+        .filter(block => block.type === "webcard")
+        .map(block => block.html)
+        .join("");
+
+    return `
+        ${titelBlocks.map(block => block.html).join("")}
+
+        ${newsHTML}
+
+        ${contentBlocks.map(block => block.html).join("")}
+
+        ${webCardsHTML
             ? `
                 <h2 class="overview-axes-title">
-                    ${escapeHTML(getAxesLabel())}
+                    ${escapeHTML(getNetworkLabel())}
                 </h2>
 
                 <div class="overview-cards overview-cards-menu">
 
-                    ${uniqueMenuDocs.map(row => {
+                    ${webCardsHTML}
 
-                        const doc =
-                            parseStructuredDoc(value(row, "documentation"));
+                </div>
+            `
+            : ""
+        }
 
-                        const text = doc.intro || doc.cards
-                            .map(card => card.text)
-                            .join(" ");
+        ${actionDocs.length
+            ? `
+                <h2 class="overview-axes-title">
+                    ${escapeHTML(getActionsLabel())}
+                </h2>
 
-                        const menu = value(row, "menu");
+                <div class="overview-cards overview-cards-menu">
 
-                        const parts = menu.split("___");
-
-                        const tag = parts[0];
-                        const family = parts[1];
-
-                        return `
-
-                            <a href="#"
-                               class="overview-card overview-card-link"
-                               data-route-family="${escapeHTML(family)}"
-                               data-route-token="${escapeHTML(menu)}"
-                               data-route-slug="${slugify(tag)}">
-
-                                <h3>${escapeHTML(doc.eyebrow || doc.title)}</h3>
-
-                                <p>${escapeHTML(text)}</p>
-
-                            </a>
-
-                        `;
-
-                    }).join("")}
+                    ${actionDocs.map(renderMenuCard).join("")}
 
                 </div>
             `
             : ""
         }
     `;
-
 }
+
+    
 
 
 /* =========================================================
@@ -954,7 +1513,7 @@ function renderProjectCard(project) {
             value(row, "idlien") === id &&
             value(row, "langue") === currentLanguage() &&
             (
-                value(row, "type").includes("40%%%Beschreibung___Dokumentation") ||
+                value(row, "type").includes("40%%%Einleitung___Dokumentation") ||
                 !menu ||
                 ["0000", "00000"].includes(menu)
             ) &&
@@ -1346,6 +1905,14 @@ function renderPlainOverview(entityId) {
 
     });
 
+    const titelDocs = uniqueDocs.filter(row =>
+        isTitelType(value(row, "type"))
+    );
+
+    const otherDocs = uniqueDocs.filter(row =>
+        !isTitelType(value(row, "type"))
+    );
+
     if (!uniqueDocs.length) {
         return "";
     }
@@ -1353,7 +1920,15 @@ function renderPlainOverview(entityId) {
     return `
         <section class="entity-overview">
 
-            ${uniqueDocs.map(row => `
+            ${titelDocs.map(row => `
+
+                <div class="display-title">
+                    ${escapeHTML(value(row, "documentation"))}
+                </div>
+
+            `).join("")}
+
+            ${otherDocs.map(row => `
 
                 <div class="project-documentation">
 
@@ -1382,7 +1957,6 @@ function renderPlainOverview(entityId) {
 
         </section>
     `;
-
 }
 
 
@@ -1408,6 +1982,8 @@ function renderProjectDetail(projectId) {
     const overview = renderPlainOverview(projectId);
 
     const tree = renderLinkTree(projectId, 1, [projectId]);
+
+    const news = renderNewsSection(getNewsDocs([projectId]));
 
     return `
         <div class="detail-shell">
@@ -1445,6 +2021,8 @@ function renderProjectDetail(projectId) {
 
             ${overview}
 
+            ${news}
+
             <hr>
 
             ${tree || "<p>Aucun lien correspondant à ce projet.</p>"}
@@ -1458,6 +2036,211 @@ function renderProjectDetail(projectId) {
 /* =========================================================
    14. AFFICHAGE DU CONTENU PRINCIPAL
    ========================================================= */
+
+function getParentTitle(entityId) {
+
+    const bareId = String(entityId).replace(/^[^%]*%%%/, "");
+
+    const row = visibleLinks().find(link =>
+        value(link, "idlien").replace(/^[^%]*%%%/, "") === bareId
+    );
+
+    return row ? value(row, "lien") : "";
+
+}
+
+function renderTypeDocs(family) {
+
+    const lang = currentLanguage();
+
+    // Documentations dont le type se termine par ___famille,
+    // rattachées à n'importe quel lien (projet, étape, ...).
+    const docs = visibleDocumentation().filter(row =>
+        value(row, "type").replace(/^[^%]*%%%/, "").endsWith("___" + family) &&
+        value(row, "documentation")
+    );
+
+    // Une ligne par contenu : langue courante, sinon de.
+    const docMap = new Map();
+
+    docs.forEach(row => {
+
+        const key = [
+            value(row, "idlien"),
+            value(row, "type"),
+            value(row, "date")
+        ].join("|");
+
+        const rowLang = value(row, "langue");
+
+        const priority = rowLang === lang ? 0 : rowLang === "de" ? 1 : 2;
+
+        const existing = docMap.get(key);
+
+        if (!existing || priority < existing.priority) {
+            docMap.set(key, { row, priority });
+        }
+
+    });
+
+    const uniqueDocs = sortByOrdre([...docMap.values()].map(e => e.row));
+
+    if (!uniqueDocs.length) {
+        return "";
+    }
+
+    return `
+        <section class="entity-overview">
+
+            ${uniqueDocs.map(row => `
+
+                <div class="type-doc-card">
+
+                    <h3 class="type-doc-title">
+                        ${escapeHTML(
+                            formatLink(
+                                getParentTitle(value(row, "idlien")) ||
+                                formatDocumentationType(value(row, "type")),
+                                value(row, "idlien"),
+                                !isPublic()
+                            )
+                        )}
+                    </h3>
+
+                    ${value(row, "date")
+                        ? `<p class="news-date">
+                               ${escapeHTML(value(row, "date"))}
+                           </p>`
+                        : ""
+                    }
+
+                    <div class="markdown-content">
+                        ${renderMarkdown(value(row, "documentation"))}
+                    </div>
+
+                </div>
+
+            `).join("")}
+
+        </section>
+    `;
+
+}
+
+function getTypeFamilyPage(token) {
+
+    // Renvoie la famille si le tag de la page correspond à une famille
+    // de types (Agenda, Publikationen), sinon "".
+    // Ex. : token "Agenda___Web" -> tag "Agenda" -> famille "Agenda".
+    const bare = String(token).replace(/^[^%]*%%%/, "");
+
+    const tag = bare.split("___")[0];
+
+    for (const family of ["Agenda", "Publikationen"]) {
+
+        if (tag === family) {
+            return family;
+        }
+
+    }
+
+    return "";
+
+}
+
+function renderCategoryDocs(token) {
+
+    const lang = currentLanguage();
+
+    const organizationToken = getOrganizationToken();
+
+    // Toutes les documentations de l'organisme dont le menu
+    // contient le token de la page (Ziel, Einleitung, Titel, ...).
+    const docs = visibleDocumentation().filter(row => {
+
+        const menus = value(row, "menu").split(",").map(t => t.trim());
+
+        return (
+            value(row, "idlien") === organizationToken &&
+            value(row, "documentation") &&
+            menus.some(menu =>
+                menu === token ||
+                menu.replace(/^[^%]*%%%/, "") === token.replace(/^[^%]*%%%/, "")
+            )
+        );
+
+    });
+
+    // Une seule ligne par contenu : langue courante, sinon de,
+    // sinon la première rencontrée.
+    const docMap = new Map();
+
+    docs.forEach(row => {
+
+        const key = [
+            value(row, "type"),
+            value(row, "menu"),
+            value(row, "date")
+        ].join("|");
+
+        const rowLang = value(row, "langue");
+
+        const priority = rowLang === lang ? 0 : rowLang === "de" ? 1 : 2;
+
+        const existing = docMap.get(key);
+
+        if (!existing || priority < existing.priority) {
+            docMap.set(key, { row, priority });
+        }
+
+    });
+
+    const uniqueDocs = [...docMap.values()].map(entry => entry.row);
+
+    return `
+        <section class="entity-overview">
+
+            ${uniqueDocs.map(row => {
+
+                if (isTitelType(value(row, "type"))) {
+                    return `<div class="display-title">
+                                ${escapeHTML(value(row, "documentation"))}
+                            </div>`;
+                }
+
+                // Einleitung : titre contour + texte SANS son H1.
+                if (value(row, "type").includes("Einleitung___Dokumentation")) {
+
+                    const parsed = parseStructuredDoc(value(row, "documentation"));
+
+                    // Retire le H1 (et le H2 éventuel) du Markdown
+                    // pour éviter la répétition du titre.
+                    const text = String(value(row, "documentation"))
+                        .split("\n")
+                        .filter(line => {
+                            const trimmed = line.trim();
+                            return !trimmed.startsWith("# ");
+                        })
+                        .join("\n")
+                        .trim();
+
+                    return renderCategorySection(
+                        parsed.eyebrow || parsed.title,
+                        text
+                    );
+
+                }
+
+                // Autres types (Ziel, ...) : rendu hero habituel.
+                return renderStructuredOverview(value(row, "documentation"));
+
+            }).join("")}
+
+        </section>
+    `;
+
+}
+
 
 function renderContent() {
 
@@ -1473,6 +2256,22 @@ function renderContent() {
 
     const route = state.route;
 
+    // Bloc Actualité selon la page :
+    //   - Accueil : blogs de tous les projets de l'organisme.
+    //   - Page catégorie : blogs des projets de cette catégorie.
+    const newsHTML = route.family === "Organisme"
+        ? renderNewsSection(getNewsDocs(null))
+        : renderNewsSection(
+              getNewsDocs(getProjects().map(p => value(p, "idlien")))
+          );
+
+    // Sur l'accueil, l'actualité est insérée dans l'aperçu (sous le titre).
+    const standaloneNewsHTML = route.family === "Organisme"
+        ? ""
+        : newsHTML;
+
+    // Aperçu accueil (titre géant, rubriques, ...) : seulement sur
+    // la page d'accueil, avec le bloc Actualité passé en paramètre.
     let overview = "";
 
     if (route.family === "Organisme") {
@@ -1486,36 +2285,47 @@ function renderContent() {
 
         if (organization) {
             overview = renderEntityOverview(
-                value(organization, "idlien")
+                value(organization, "idlien"),
+                newsHTML
             );
         }
 
     }
 
+    const PROJECT_FAMILIES = ["Akteur", "Projekttype", "Sektor"];
 
+    // Pages Web (Warum, Über uns, Agenda, Publikationen, ...) :
+    // documentation + actualité.
+    if (route.family !== "Organisme" &&
+        !PROJECT_FAMILIES.includes(route.family)) {
+
+        const typeFamily = getTypeFamilyPage(route.token);
+
+        const categoryDocs = typeFamily
+            ? renderTypeDocs(typeFamily)
+            : renderCategoryDocs(route.token);
+
+        container.innerHTML = `
+            ${categoryDocs}
+            ${standaloneNewsHTML}
+        `;
+
+        return;
+    }
+
+    // Pages Organisme et catégories à projets.
     const projects = getProjects();
 
-    const heading = route.family !== "Organisme"
-        ? `<p class="page-heading">
-               <a href="#"
-                  class="home-link"
-                  data-route-family="Organisme"
-                  data-route-token=""
-                  data-route-slug="home">home</a>
-               &gt; ${escapeHTML(
-                   route.token
-                       ? `${route.family} - ${route.token.split("___")[0]}`
-                       : route.family
-               )}
-           </p>`
+    const categoryDocs = route.family !== "Organisme"
+        ? renderCategoryDocs(route.token)
         : "";
-
 
     if (!projects.length) {
 
         container.innerHTML = `
-            ${heading}
+            ${categoryDocs}
             ${overview}
+            ${standaloneNewsHTML}
             <div class="message message-info">
                 Aucun projet / Nessun progetto / No projects / Keine Projekte
             </div>
@@ -1526,13 +2336,13 @@ function renderContent() {
 
 
     container.innerHTML = `
-        ${heading}
+        ${categoryDocs}
         ${overview}
+        ${standaloneNewsHTML}
         ${projects.map(renderProjectCard).join("")}
     `;
 
 }
-
 
 /* =========================================================
    15. URL EN CHEMINS : /{organisation}/{langue}/{filtre}
@@ -1797,7 +2607,7 @@ function renderAll() {
 
     renderControls();
     renderOrganizationFilter();
-    renderNavigation();
+    renderEinleitungNavigation();
     renderOrganization();
     renderContent();
 

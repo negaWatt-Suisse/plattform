@@ -23,36 +23,15 @@
 
     <main class="app-container">
 
-        <!-- En-tête et logo de l'organisation -->
+        <!-- Barre organisation : logo + contrôles sur une ligne -->
         <header id="organization-header">
 
             <div id="organization-logo"></div>
 
-            <div id="organization-title"></div>
-
-        </header>
-
-
-        <!-- Barre de navigation principale -->
-        <section class="main-header">
-
             <div class="header-controls">
 
-                <!-- Choix de l'organisation -->
-                <div class="control-group" id="organization-navigation">
+                <div id="organization-filter"></div>
 
-                    <button data-organization="netzwerk" class="active">
-                        Netzwerk
-                    </button>
-
-                    <button data-organization="negawatt-ch">
-                        négaWatt-CH
-                    </button>
-
-                </div>
-
-
-                <!-- Choix de confidentialité -->
                 <div class="control-group" id="privacy-navigation">
 
                     <button data-privacy="private" class="active">
@@ -65,27 +44,19 @@
 
                 </div>
 
+            </div>
 
-                <!-- Choix de langue -->
-                <div class="control-group" id="language-navigation">
+        </header>
 
-                    <button data-language="de" class="active">
-                        DE
-                    </button>
 
-                    <button data-language="fr">
-                        FR
-                    </button>
+        <!-- Barre de navigation principale -->
+        <section class="main-header">
 
-                    <button data-language="it">
-                        IT
-                    </button>
+            <div class="header-controls">
 
-                    <button data-language="en">
-                        EN
-                    </button>
+                <!-- Filtre organisme -->
+                <div id="organization-filter"></div>
 
-                </div>
 
             </div>
 
@@ -93,15 +64,7 @@
 
 
         <!-- Navigation par catégories -->
-        <nav id="main-navigation">
-
-            <div id="navigation-akteur"></div>
-
-            <div id="navigation-projekttype"></div>
-
-            <div id="navigation-sektor"></div>
-
-        </nav>
+        <nav id="einleitung-navigation"></nav>
 
 
         <!-- Contenu principal -->

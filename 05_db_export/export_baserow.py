@@ -222,6 +222,10 @@ def add_translations(table_name, rows, translation_rows):
 # AJUSTEMENTS SPÉCIFIQUES REPRIS DU CODE R
 # ---------------------------------------------------------------------
 
+def strip_id_prefix(text):
+    """Retire le préfixe numérique avant %%% (ex. 44%%%Umsetzung -> Umsetzung)."""
+    return re.sub(r"^\d+%%%", "", text) if isinstance(text, str) else text
+
 def clean_special_tables(tables):
     """Normalise les identifiants et éclate les liens multi-parents."""
 
@@ -278,7 +282,38 @@ def clean_special_tables(tables):
         cleaned_docs.append(item)
 
     tables["documentation"] = cleaned_docs
+
+
+    cleaned_tags = []
+    for row in tables["tag"]:
+        item = dict(row)
+        item["idtag"] = strip_id_prefix(item.get("idtag"))
+        cleaned_tags.append(item)
+    tables["tag"] = cleaned_tags
+
+    cleaned_trads = []
+    for row in tables["traduction"]:
+        item = dict(row)
+        item["idtag"] = strip_id_prefix(item.get("idtag"))
+        cleaned_trads.append(item)
+    tables["traduction"] = cleaned_trads
+
+
     return tables
+
+# ---------------------------------------------------------------------
+# NETTOYAGE
+# ---------------------------------------------------------------------
+
+def clean_labels(tables):
+    """Remplace tous les \\_ par _ dans toutes les valeurs de toutes les tables."""
+    for rows in tables.values():
+        for row in rows:
+            for key in row:
+                if isinstance(row[key], str):
+                    row[key] = row[key].replace("\\_", "_")
+    return tables
+
 
 
 # ---------------------------------------------------------------------
@@ -339,6 +374,8 @@ def main():
 
     print("Application des ajustements...")
     tables = clean_special_tables(tables)
+
+    tables = clean_labels(tables)
 
     print(f"Écriture des fichiers dans : {OUTPUT_DIR}")
     for name, rows in tables.items():
